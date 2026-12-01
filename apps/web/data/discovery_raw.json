@@ -1,6 +1,6 @@
 {
   "meta": {
-    "run_at": "2026-11-30T15:28:50.875422+00:00",
+    "run_at": "2026-12-01T22:40:29.919360+00:00",
     "actor": "apidojo~tiktok-scraper-api",
     "filterVersion": "v4-strong-pl-evidence",
     "seedIndices": [
@@ -13,6 +13,7 @@
       486,
       535,
       554,
+      579,
       405,
       438,
       488,
@@ -27,8 +28,7 @@
       282,
       477,
       484,
-      419,
-      479
+      419
     ],
     "startSeed": 450,
     "seeds_requested": [
@@ -41,6 +41,7 @@
       "szarlotka",
       "rodzicielstwo",
       "nauczyciel",
+      "macierzynstwo",
       "hiszpania",
       "bieganie",
       "discopolo",
@@ -55,10 +56,15 @@
       "biedronka",
       "placki",
       "gry",
-      "girlsofwarsaw",
-      "gofry"
+      "girlsofwarsaw"
     ],
-    "seeds_completed": [],
+    "seeds_completed": [
+      "słodycze",
+      "sephorapolska",
+      "wspolpracareklamowa",
+      "cojem",
+      "córka"
+    ],
     "resultsPerSeed": 20,
     "location": "PL",
     "dateRange": "LAST_THREE_MONTHS",
@@ -67,20 +73,2471 @@
     "minStrongPLSignals": 1,
     "minPLConfidence": 50.0,
     "stats": {
-      "unique_creators": 0,
-      "accepted_candidates_latest_run": 0
+      "posts_in": 50,
+      "unique_creators": 45,
+      "below_min_followers": 17,
+      "below_min_strong_pl_signals": 1,
+      "accepted_candidates_latest_run": 27
     },
-    "per_seed": [],
-    "errors": [
+    "per_seed": [
       {
         "seed": "słodycze",
-        "error": "Apify request failed: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCycle.endAt). The Free plan limit can't be raised. To continue now, upgrade at https://console.apify.com/billing/subscription.\"\n  }\n}"
+        "rows_returned": 10,
+        "usable_posts": 10,
+        "demo_rows": 0,
+        "status": "productive",
+        "accepted_candidates": 5,
+        "new_candidates": 2,
+        "known_or_cross_seed_candidates": 3
+      },
+      {
+        "seed": "sephorapolska",
+        "rows_returned": 10,
+        "usable_posts": 10,
+        "demo_rows": 0,
+        "status": "productive",
+        "accepted_candidates": 4,
+        "new_candidates": 1,
+        "known_or_cross_seed_candidates": 3
+      },
+      {
+        "seed": "wspolpracareklamowa",
+        "rows_returned": 10,
+        "usable_posts": 10,
+        "demo_rows": 0,
+        "status": "productive",
+        "accepted_candidates": 9,
+        "new_candidates": 5,
+        "known_or_cross_seed_candidates": 4
+      },
+      {
+        "seed": "cojem",
+        "rows_returned": 10,
+        "usable_posts": 10,
+        "demo_rows": 0,
+        "status": "productive",
+        "accepted_candidates": 5,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 5
+      },
+      {
+        "seed": "córka",
+        "rows_returned": 10,
+        "usable_posts": 10,
+        "demo_rows": 0,
+        "status": "productive",
+        "accepted_candidates": 4,
+        "new_candidates": 1,
+        "known_or_cross_seed_candidates": 3
+      },
+      {
+        "seed": "siłownia",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "szarlotka",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "rodzicielstwo",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "nauczyciel",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "macierzynstwo",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "hiszpania",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "bieganie",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "discopolo",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "zdrowiepsychiczne",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "zwiazek",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "czosnek",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "kobiety",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "pizza polska",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "góry polska",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "polskamuzyka",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "jesienneprzepisy",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "biedronka",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "placki",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "gry",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
+      },
+      {
+        "seed": "girlsofwarsaw",
+        "rows_returned": 10,
+        "usable_posts": 0,
+        "demo_rows": 10,
+        "status": "demo_only",
+        "accepted_candidates": 0,
+        "new_candidates": 0,
+        "known_or_cross_seed_candidates": 0
       }
     ],
+    "errors": [],
     "migration": {
       "legacy_rows_revalidated": 0,
       "legacy_rows_quarantined": 0
     }
   },
-  "posts": []
+  "posts": [
+    {
+      "seed": "słodycze",
+      "id": "7711687066865667367",
+      "title": "Promocja do 28.11 w Lidlu, nie ma kuponów wystrczy zeskanować kartę lidla, po więcej promocji obserwuj mój profil. #słodycze #wyprzedaż #promocje #zakupy ",
+      "views": 169469,
+      "likes": 4476,
+      "comments": 33,
+      "shares": 3041,
+      "bookmarks": 1530,
+      "hashtags": [
+        "słodycze",
+        "wyprzedaż",
+        "promocje",
+        "zakupy"
+      ],
+      "uploadedAtFormatted": "2026-11-24T10:44:36.000Z",
+      "channel": {
+        "id": "7384458286768129056",
+        "name": "promkowe.hity",
+        "username": "promkowe.hity",
+        "profile_url": "https://www.tiktok.com/@promkowe.hity",
+        "followers": 279794,
+        "following": 188,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "słodycze",
+      "id": "7700573183052746016",
+      "title": "Mega cukierek 1 metr ze słodyczami Milka🔥🔥🔥🔥od 250 zł❤️❤️❤️#prezenturodzinowy #slodkiprezent🎁🎁 #cukierek1metr #bukietjadalny #jadalnebukiety ",
+      "views": 464156,
+      "likes": 7912,
+      "comments": 280,
+      "shares": 2390,
+      "bookmarks": 1790,
+      "hashtags": [
+        "prezenturodzinowy",
+        "slodkiprezent🎁🎁",
+        "cukierek1metr",
+        "bukietjadalny",
+        "jadalnebukiety"
+      ],
+      "uploadedAtFormatted": "2026-10-25T11:56:54.000Z",
+      "channel": {
+        "id": "7620144094626759712",
+        "name": "WOW bukiety",
+        "username": "svit929",
+        "profile_url": "https://www.tiktok.com/@svit929",
+        "followers": 7219,
+        "following": 47,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": {
+        "poiName": "Muzeum Motoryzacji Wena w Oławie",
+        "address": "Zielna 1B, 55-200 Oława, Lower Silesian, Poland",
+        "cityName": "Olawa",
+        "regionCode": "798544"
+      },
+      "polish_signals": [
+        "poi_pl",
+        "polish_text"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "poi_pl",
+          "polish_text"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "słodycze",
+      "id": "7687308293760470304",
+      "title": "Drogo czy spoko cena? 😏🥜  @KOLOROWA BABECZKA jak zwykle nie zawiodła i dowiozła (dosłownie i w przenosi). 🔥 . gigantyczne monoporcje, test monoporcji, wielkie desery, gigantyczne desery, test słodyczy, test deserów, monoporcje XXL, cukiernicze viralowe desery, nietypowe desery, wielkie ciastka, słodki test, deser XXL, viralowe słodycze, Kolorowa Babeczka, testujemy gigantyczne monoporcje #monoporcje #gigantycznedesery #testjedzenia #slodkosci #FoodTok",
+      "views": 1143151,
+      "likes": 47712,
+      "comments": 534,
+      "shares": 3733,
+      "bookmarks": 4659,
+      "hashtags": [
+        "monoporcje",
+        "gigantycznedesery",
+        "testjedzenia",
+        "slodkosci",
+        "foodtok"
+      ],
+      "uploadedAtFormatted": "2026-09-19T18:02:20.000Z",
+      "channel": {
+        "id": "6810008393450488837",
+        "name": "Rocksanka",
+        "username": "rocksankaroxi",
+        "profile_url": "https://www.tiktok.com/@rocksankaroxi",
+        "followers": 625378,
+        "following": 340,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "słodycze",
+      "id": "7702364109559418144",
+      "title": "Nasze cukierkowe boxy w świątecznym wydaniu 😍🍫 Idealne na prezent dla bliskiej osoby! 🎀✨ Który wybierasz – różowy 💗 czy niebieski 💙? 😍 #CandyBox #SlodkiPrezent #PomyslNaPrezent #SwiatecznePrezenty #Slodkosci  ",
+      "views": 24076,
+      "likes": 362,
+      "comments": 10,
+      "shares": 85,
+      "bookmarks": 221,
+      "hashtags": [
+        "candybox",
+        "slodkiprezent",
+        "pomyslnaprezent",
+        "swiateczneprezenty",
+        "slodkosci"
+      ],
+      "uploadedAtFormatted": "2026-10-30T07:46:39.000Z",
+      "channel": {
+        "id": "7377230409329820705",
+        "name": "Upominkowa Przystań",
+        "username": "upominkowa_przystan",
+        "profile_url": "https://www.tiktok.com/@upominkowa_przystan",
+        "followers": 15802,
+        "following": 381,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": {
+        "poiName": "Staszów",
+        "address": "Staszow, Staszow, Swietokrzyskie, Poland",
+        "cityName": "Staszow",
+        "regionCode": "798544"
+      },
+      "polish_signals": [
+        "poi_pl",
+        "polish_text"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "poi_pl",
+          "polish_text"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "słodycze",
+      "id": "7709114031986052385",
+      "title": "‼️PROMOCJA‼️ Ciasteczka z karmelem i orzeszkami w czekoladzie AŻ O 80% TANIEJ! #ciasteczka #słodycze #dc #polska #tiktokshop ",
+      "views": 546778,
+      "likes": 2942,
+      "comments": 103,
+      "shares": 183,
+      "bookmarks": 385,
+      "hashtags": [
+        "ciasteczka",
+        "słodycze",
+        "dc",
+        "polska",
+        "tiktokshop"
+      ],
+      "uploadedAtFormatted": "2026-11-17T12:19:48.000Z",
+      "channel": {
+        "id": "7320400207652799521",
+        "name": "Agent Dak",
+        "username": "dak_agent",
+        "profile_url": "https://www.tiktok.com/@dak_agent",
+        "followers": 672,
+        "following": 7,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "hashtag_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "hashtag_pl",
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 100.0
+      }
+    },
+    {
+      "seed": "słodycze",
+      "id": "7706236251812236576",
+      "title": "Dalibyście 660 zł za taki deser? 💸👀 . gigant owoce, monoporcje owocowe, test monoporcji, desery w kształcie owoców, gigantyczne desery, test słodyczy, musowe desery, owocowe słodkości #Monoporcje #GigantOwoce #TestSłodyczy #DeseryOwocowe #testdeserów",
+      "views": 1202705,
+      "likes": 44261,
+      "comments": 560,
+      "shares": 4842,
+      "bookmarks": 3813,
+      "hashtags": [
+        "monoporcje",
+        "gigantowoce",
+        "testsłodyczy",
+        "deseryowocowe",
+        "testdeserów"
+      ],
+      "uploadedAtFormatted": "2026-11-09T18:12:33.000Z",
+      "channel": {
+        "id": "6810008393450488837",
+        "name": "Rocksanka",
+        "username": "rocksankaroxi",
+        "profile_url": "https://www.tiktok.com/@rocksankaroxi",
+        "followers": 625378,
+        "following": 340,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "słodycze",
+      "id": "7688274826988981536",
+      "title": "7 smaków liofilizowanych słodyczy w jednym boxie 🍭🤍 Który smak wybralibyście jako pierwszy? 👀 U nas Milky Way zrobił największe zamieszanie 😂 #liofilizowane #slodycze #mysterybox #testujemy #tiktokpolska  @𝐅𝐚𝐦𝐢𝐥𝐲 𝐁𝐢𝐭𝐞𝐬 🍕 ",
+      "views": 50500,
+      "likes": 845,
+      "comments": 8,
+      "shares": 16,
+      "bookmarks": 81,
+      "hashtags": [
+        "liofilizowane",
+        "slodycze",
+        "mysterybox",
+        "testujemy",
+        "tiktokpolska",
+        "@𝐅𝐚𝐦𝐢𝐥𝐲 𝐁𝐢𝐭𝐞𝐬 🍕"
+      ],
+      "uploadedAtFormatted": "2026-09-22T08:33:05.000Z",
+      "channel": {
+        "id": "7582319676623094807",
+        "name": "𝐅𝐚𝐦𝐢𝐥𝐲 𝐁𝐢𝐭𝐞𝐬 🍕",
+        "username": "bites_family",
+        "profile_url": "https://www.tiktok.com/@bites_family",
+        "followers": 44791,
+        "following": 129,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "hashtag_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "hashtag_pl",
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 100.0
+      }
+    },
+    {
+      "seed": "słodycze",
+      "id": "7709816357650500896",
+      "title": "Ciastka za 1 GROSZ 😱 Nutlove Milky Cookie z karmelem i orzeszkami, 8 sztuk, bez dodanego cukru. Oferta dla nowych klientów, darmowa dostawa. Klikaj koszyk zanim zniknie! 🛒 #tiktokshop #promocja #okazja #słodycze #tiktokmademebuyit ",
+      "views": 1440138,
+      "likes": 2134,
+      "comments": 126,
+      "shares": 711,
+      "bookmarks": 3186,
+      "hashtags": [
+        "tiktokshop",
+        "promocja",
+        "okazja",
+        "słodycze",
+        "tiktokmademebuyit"
+      ],
+      "uploadedAtFormatted": "2026-11-19T09:45:11.000Z",
+      "channel": {
+        "id": "7172914222186152966",
+        "name": "FacetWPizamie",
+        "username": "facetwpizamie",
+        "profile_url": "https://www.tiktok.com/@facetwpizamie",
+        "followers": 8084,
+        "following": 2781,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "słodycze",
+      "id": "7704362013274688801",
+      "title": "Mega słodkie i mega dobre! Nigdy nie miałam tyle zapasów żelek w domu 🫣  Reklama / afilacja  @Żelki Vangusto #zelki #żelki #słodycze #vangusto #odpust  ",
+      "views": 885900,
+      "likes": 2395,
+      "comments": 77,
+      "shares": 256,
+      "bookmarks": 532,
+      "hashtags": [
+        "zelki",
+        "żelki",
+        "słodycze",
+        "vangusto",
+        "odpust"
+      ],
+      "uploadedAtFormatted": "2026-11-04T16:59:31.000Z",
+      "channel": {
+        "id": "6869794542670693377",
+        "name": "PolecamyDoDomu",
+        "username": "polecamydodomu",
+        "profile_url": "https://www.tiktok.com/@polecamydodomu",
+        "followers": 1032,
+        "following": 547,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "słodycze",
+      "id": "7700947407135132960",
+      "title": "Paczka ze słodyczami Kinder ze sklepu Słodyczowo! 🍬 Najnowsza, włoska dostawa słodyczy Kinder już jest dostępna w sklepie Słodyczowo!  Wpadajcie, bo jest w czym wybierać, a mamy też nowości od Kinder!  A w komentarzu oznacz osobę, która uwielbia słodycze Kinder 😍 #słodyczezagraniczne #słodyczekinder #slodyczowosklep #rogaliki #włoskiesłodycze ",
+      "views": 26054,
+      "likes": 338,
+      "comments": 21,
+      "shares": 36,
+      "bookmarks": 65,
+      "hashtags": [
+        "słodyczezagraniczne",
+        "słodyczekinder",
+        "slodyczowosklep",
+        "rogaliki",
+        "włoskiesłodycze"
+      ],
+      "uploadedAtFormatted": "2026-10-26T12:09:06.000Z",
+      "channel": {
+        "id": "6961397645773784069",
+        "name": "Słodyczowo Sklep",
+        "username": "slodyczowosklep",
+        "profile_url": "https://www.tiktok.com/@slodyczowosklep",
+        "followers": 528015,
+        "following": 2,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "sephorapolska",
+      "id": "7711043719880805665",
+      "title": "Miłość od pierwszego użycia ! @Sephora Polska ",
+      "views": 748264,
+      "likes": 19967,
+      "comments": 37,
+      "shares": 3014,
+      "bookmarks": 7352,
+      "hashtags": [],
+      "uploadedAtFormatted": "2026-11-22T17:07:58.000Z",
+      "channel": {
+        "id": "7259659568324543514",
+        "name": "Olga🫒 •IG VolgaV",
+        "username": "volgav4",
+        "profile_url": "https://www.tiktok.com/@volgav4",
+        "followers": 2868,
+        "following": 136,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": {
+        "poiName": "Poznań",
+        "address": "Poznań, Polônia",
+        "cityName": "",
+        "regionCode": "798544"
+      },
+      "polish_signals": [
+        "polish_text",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text"
+        ],
+        "weak_signals": [
+          "title_marker_pl"
+        ],
+        "negative_signals": [
+          "poi_foreign"
+        ],
+        "pl_confidence": 62.5
+      }
+    },
+    {
+      "seed": "sephorapolska",
+      "id": "7710280274734501152",
+      "title": "#blackfriday #sephora #sephorapolska #kosmetyki #makijaz @Sephora Polska @Fenty Beauty @Clarins Official @Erborian Polska @Benefit Poland @Lancôme @YSL Beauty ",
+      "views": 11570,
+      "likes": 487,
+      "comments": 56,
+      "shares": 5,
+      "bookmarks": 135,
+      "hashtags": [
+        "blackfriday",
+        "sephora",
+        "sephorapolska",
+        "kosmetyki",
+        "makijaz"
+      ],
+      "uploadedAtFormatted": "2026-11-20T15:45:23.000Z",
+      "channel": {
+        "id": "6611555526009913349",
+        "name": "J.tere  | Justyna Tomasik",
+        "username": "j.tere",
+        "profile_url": "https://www.tiktok.com/@j.tere",
+        "followers": 423482,
+        "following": 910,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "hashtag_pl",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "hashtag_pl",
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 95.0
+      }
+    },
+    {
+      "seed": "sephorapolska",
+      "id": "7712414840471489825",
+      "title": "Dziewczyny co kupujecie? 💅🩷 . @Sephora Polska  . #sephora #blackfriday #promocje #blackweek #makeup ",
+      "views": 30423,
+      "likes": 1524,
+      "comments": 84,
+      "shares": 68,
+      "bookmarks": 420,
+      "hashtags": [
+        "sephora",
+        "blackfriday",
+        "promocje",
+        "blackweek",
+        "makeup"
+      ],
+      "uploadedAtFormatted": "2026-11-26T09:48:40.000Z",
+      "channel": {
+        "id": "7263025145937118240",
+        "name": "makeupelza",
+        "username": "makeupelza",
+        "profile_url": "https://www.tiktok.com/@makeupelza",
+        "followers": 38248,
+        "following": 195,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl",
+        "pt"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 87.5
+      }
+    },
+    {
+      "seed": "sephorapolska",
+      "id": "7714037300899941665",
+      "title": "Dorwałyście coś fajnego ?🙈💕dorwałam jeszcze zestawy świąteczne ale moja rodzinka to ogląda 😅🤭@Sephora Polska  #blackfriday #sephorasale #sephora #sephorahaul #shoppingfun  sale| blackfriday| sephorasale| sephora| sephorahaul|shoppingfun| shoppingday| shoppingvlog| zakupy|haul| makeup| makijaz| girlytok| minivlog| makeupbymario| charlottetilbury| ",
+      "views": 5246,
+      "likes": 532,
+      "comments": 13,
+      "shares": 9,
+      "bookmarks": 74,
+      "hashtags": [
+        "blackfriday",
+        "sephorasale",
+        "sephora",
+        "sephorahaul",
+        "shoppingfun"
+      ],
+      "uploadedAtFormatted": "2026-11-30T18:44:34.000Z",
+      "channel": {
+        "id": "7589228775357301782",
+        "name": "Natala🧸🧖🏼‍♀️",
+        "username": "natalia_natalala",
+        "profile_url": "https://www.tiktok.com/@natalia_natalala",
+        "followers": 1506,
+        "following": 24,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": {
+        "poiName": "Gdańsk",
+        "address": "Gdansk, Pomeranian, Poland",
+        "cityName": "",
+        "regionCode": "798544"
+      },
+      "polish_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "poi_pl",
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 100.0
+      }
+    },
+    {
+      "seed": "sephorapolska",
+      "id": "7712743561753660705",
+      "title": "Moje top produkty, które uwielbiam i sprawdzą się wielu z Was ✨ (Marka Rhode nie jest objęta rabatem)  @YSL Beauty @Lancôme @Sephora Polska  #makeup #najlepszeproduktydomakijażu #sephora #blackfriday ",
+      "views": 14992,
+      "likes": 490,
+      "comments": 29,
+      "shares": 22,
+      "bookmarks": 167,
+      "hashtags": [
+        "makeup",
+        "najlepszeproduktydomakijażu",
+        "sephora",
+        "blackfriday"
+      ],
+      "uploadedAtFormatted": "2026-11-27T07:04:17.000Z",
+      "channel": {
+        "id": "7051665954065318918",
+        "name": "agnieszkachyżyńskamakeup",
+        "username": "agnieszkachyzynskamakeup",
+        "profile_url": "https://www.tiktok.com/@agnieszkachyzynskamakeup",
+        "followers": 122,
+        "following": 45,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 97.5
+      }
+    },
+    {
+      "seed": "sephorapolska",
+      "id": "7713286643167268129",
+      "title": "Polujemy w Sephora na kosmetyki w promocji ✨🛍️ A wy co upolowaliście? ❤️ @Sephora Polska  #sephora #sephorasale #kosmetyki #zakupy #minivlog Sephora promocje | Black Friday | Podkład Charlotte | Gisou | Rozświetlacz Cookie Benefit | K18 | Yepoda płatki pod oczy | AESTURA | Kosmetyki do makijażu | Makeup | Pielęgnacja skóry | Skin care sephora ",
+      "views": 5668,
+      "likes": 378,
+      "comments": 62,
+      "shares": 8,
+      "bookmarks": 53,
+      "hashtags": [
+        "sephora",
+        "sephorasale",
+        "kosmetyki",
+        "zakupy",
+        "minivlog"
+      ],
+      "uploadedAtFormatted": "2026-11-28T18:11:37.000Z",
+      "channel": {
+        "id": "6992685435073053702",
+        "name": "Klaudasiak",
+        "username": "klaudasiak",
+        "profile_url": "https://www.tiktok.com/@klaudasiak",
+        "followers": 12644,
+        "following": 152,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 97.5
+      }
+    },
+    {
+      "seed": "sephorapolska",
+      "id": "7702180804113239328",
+      "title": "Sephora Black Friday- czyli co warto kupić! 💄❤️ @Sephora Polska  #blackfriday #sephorablackfriday #sephoramusthaves #sephora #kosmetyki  Sephora | Kosmetyki | Makijaż | Makeup by Mario bronzer | Huda Beauty puder | Hourglass paleta | Charlotte Tilbury baza | Benefit brwi | YSL bronzer | Chanel puder | Tarte | Dior paleta",
+      "views": 93179,
+      "likes": 5424,
+      "comments": 92,
+      "shares": 208,
+      "bookmarks": 1364,
+      "hashtags": [
+        "blackfriday",
+        "sephorablackfriday",
+        "sephoramusthaves",
+        "sephora",
+        "kosmetyki"
+      ],
+      "uploadedAtFormatted": "2026-10-29T19:55:20.000Z",
+      "channel": {
+        "id": "6992685435073053702",
+        "name": "Klaudasiak",
+        "username": "klaudasiak",
+        "profile_url": "https://www.tiktok.com/@klaudasiak",
+        "followers": 12644,
+        "following": 152,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pt",
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 97.5
+      }
+    },
+    {
+      "seed": "sephorapolska",
+      "id": "7713915791636253991",
+      "title": "Sephora Haul ✨ #BlackFriday#SephoraHaul #SephoraPolska#BeautyHaul #blackfriday ",
+      "views": 3416,
+      "likes": 93,
+      "comments": 8,
+      "shares": 0,
+      "bookmarks": 4,
+      "hashtags": [
+        "blackfriday",
+        "sephorahaul",
+        "sephorapolska",
+        "beautyhaul",
+        "blackfriday"
+      ],
+      "uploadedAtFormatted": "2026-11-30T10:53:06.000Z",
+      "channel": {
+        "id": "7160208857796445190",
+        "name": "Claudiik",
+        "username": "claudiikm",
+        "profile_url": "https://www.tiktok.com/@claudiikm",
+        "followers": 116,
+        "following": 992,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": {
+        "poiName": "Owl Mountains",
+        "address": "Owl Mountains, Nowa Ruda, Lower Silesian, Poland",
+        "cityName": "Nowa Ruda",
+        "regionCode": "798544"
+      },
+      "polish_signals": [
+        "hashtag_pl",
+        "poi_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "poi_pl"
+        ],
+        "weak_signals": [
+          "hashtag_pl",
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 95.0
+      }
+    },
+    {
+      "seed": "sephorapolska",
+      "id": "7705860646881086753",
+      "title": "Co kupiłyście ? Koniecznie fotki proszę !!🫶🏼💕@Sephora @Sephora Polska  #sephora #shoppingfun #sephorahaul #blackfriday #sephorasale  sephorasale| makeup| makijaz| shopping| shoppingfun| sephora| sephorahaul| blackfriday| hudabeauty| makeupbymario| sephoracollection| girly| ",
+      "views": 42894,
+      "likes": 2805,
+      "comments": 47,
+      "shares": 28,
+      "bookmarks": 307,
+      "hashtags": [
+        "sephora",
+        "shoppingfun",
+        "sephorahaul",
+        "blackfriday",
+        "sephorasale"
+      ],
+      "uploadedAtFormatted": "2026-11-08T17:55:01.000Z",
+      "channel": {
+        "id": "7589228775357301782",
+        "name": "Natala🧸🧖🏼‍♀️",
+        "username": "natalia_natalala",
+        "profile_url": "https://www.tiktok.com/@natalia_natalala",
+        "followers": 1506,
+        "following": 24,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pt",
+        "pl"
+      ],
+      "poi": {
+        "poiName": "Gdańsk",
+        "address": "Gdansk, Pomeranian, Poland",
+        "cityName": "",
+        "regionCode": "798544"
+      },
+      "polish_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "poi_pl",
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 100.0
+      }
+    },
+    {
+      "seed": "sephorapolska",
+      "id": "7712412608636259617",
+      "title": "Co kupić na BLACK FRIDAY w @Sephora Polska?  Skorzystajcie z -25% na nasze produkty do makijażu i zestawy.  Akcja trwa do 30.11.2026 ⌛️ #makeup #sephora #blackfriday #makijaż",
+      "views": 206024,
+      "likes": 72,
+      "comments": 2,
+      "shares": 0,
+      "bookmarks": 15,
+      "hashtags": [
+        "makeup",
+        "sephora",
+        "blackfriday",
+        "makijaż"
+      ],
+      "uploadedAtFormatted": "2026-11-26T09:40:06.000Z",
+      "channel": {
+        "id": "6807855899018068997",
+        "name": "Benefit Poland",
+        "username": "benefitpoland",
+        "profile_url": "https://www.tiktok.com/@benefitpoland",
+        "followers": 16371,
+        "following": 193,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "channel_marker_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "channel_marker_pl",
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 100.0
+      }
+    },
+    {
+      "seed": "wspolpracareklamowa",
+      "id": "7709562632117783840",
+      "title": "Gdzie oglądać anime? 👀 #anime #polska #wspolpracareklamowa #canalpluspolska #animewcanalplus @CANAL+ Polska ",
+      "views": 89622,
+      "likes": 1851,
+      "comments": 113,
+      "shares": 81,
+      "bookmarks": 704,
+      "hashtags": [
+        "anime",
+        "polska",
+        "wspolpracareklamowa",
+        "canalpluspolska",
+        "animewcanalplus"
+      ],
+      "uploadedAtFormatted": "2026-11-18T17:20:35.000Z",
+      "channel": {
+        "id": "7204423235944219653",
+        "name": "votaku",
+        "username": "votakuu",
+        "profile_url": "https://www.tiktok.com/@votakuu",
+        "followers": 103976,
+        "following": 38,
+        "provider_verified": false
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "hashtag_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "hashtag_pl",
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 100.0
+      }
+    },
+    {
+      "seed": "wspolpracareklamowa",
+      "id": "7699820354558037270",
+      "title": "Współpraca reklamowa z Pazi.ai to jest mega proste #aibuilds #fyp #claude #chatgpt #automation",
+      "views": 111776,
+      "likes": 4401,
+      "comments": 774,
+      "shares": 843,
+      "bookmarks": 3797,
+      "hashtags": [
+        "aibuilds",
+        "fyp",
+        "claude",
+        "chatgpt",
+        "automation"
+      ],
+      "uploadedAtFormatted": "2026-10-23T11:15:39.000Z",
+      "channel": {
+        "id": "7695402856846246944",
+        "name": "Wero.malinka7",
+        "username": "wero.malinka7",
+        "profile_url": "https://www.tiktok.com/@wero.malinka7",
+        "followers": 2021,
+        "following": 47,
+        "provider_verified": false
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "wspolpracareklamowa",
+      "id": "7712542072728866087",
+      "title": "Titan Falcon Tandem Oled G-Master GOB2701QSC-B1 to odkrycie nowej głębi obrazu ✌🏻  [współpraca reklamowa]  #reklama #iiyama #gmaster #oled #monitor ",
+      "views": 11640,
+      "likes": 693,
+      "comments": 9,
+      "shares": 1,
+      "bookmarks": 38,
+      "hashtags": [
+        "reklama",
+        "iiyama",
+        "gmaster",
+        "oled",
+        "monitor"
+      ],
+      "uploadedAtFormatted": "2026-11-26T18:02:20.000Z",
+      "channel": {
+        "id": "6592627983760441350",
+        "name": "Julcziana",
+        "username": "_julcziana_",
+        "profile_url": "https://www.tiktok.com/@_julcziana_",
+        "followers": 142601,
+        "following": 378,
+        "provider_verified": false
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "wspolpracareklamowa",
+      "id": "7712114926508363047",
+      "title": "#wspolpracareklamowa @MAKEAR  Wasza ulubiona akcja z sekretnymi paczkami powraca! W zeszłym roku boxy wyprzedały się błyskawicznie i obstawiam, że w tym roku sprawa będzie wygląda bardzo podobnie 😎 Jest ich tylko 100 szt a w środku znajdziesz bestsellery i naprawdę sporo błysku ✨",
+      "views": 7670,
+      "likes": 285,
+      "comments": 5,
+      "shares": 1,
+      "bookmarks": 9,
+      "hashtags": [
+        "wspolpracareklamowa"
+      ],
+      "uploadedAtFormatted": "2026-11-25T14:24:55.000Z",
+      "channel": {
+        "id": "6932206173933601798",
+        "name": "Patrycja Sikorska",
+        "username": "patrycja.sikorska",
+        "profile_url": "https://www.tiktok.com/@patrycja.sikorska",
+        "followers": 129252,
+        "following": 403,
+        "provider_verified": false
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "wspolpracareklamowa",
+      "id": "7694311936812387617",
+      "title": "[Współpraca reklamowa z marką Samsung] Przyznajcie się - kto szoruje matrycę ręcznikiem papierowym? 🤦‍♂️ W ten sposób na własne życzenie zdrapujecie powłokę antyrefleksyjną! Jak jest więc bezpieczny sposób na czyszczenie ekranu? Oglądajcie! Przy takim potworze jak Samsung Odyssey G8, który łączy krystaliczne 6K (224 PPI) z e-sportowym trybem Dual Mode (3K i 330 Hz), zrobienie rysy boli po prostu fizycznie. Zadbajcie o swoje stanowiska i odłóżcie tę chemię!   👇 Sprawdźcie tego potwora od @Samsung Polska https://www.samsung.com/pl/monitors/gaming/odyssey-q8-q80hs-32-inch-dual-mode-6k-165hz-3k-330hz-ls32hq802esxen/ #wspolpracareklamowa #samsung #poradnik #odysseyg8 #czyszczenie   ",
+      "views": 29682,
+      "likes": 1159,
+      "comments": 23,
+      "shares": 117,
+      "bookmarks": 1004,
+      "hashtags": [
+        "wspolpracareklamowa",
+        "samsung",
+        "poradnik",
+        "odysseyg8",
+        "czyszczenie"
+      ],
+      "uploadedAtFormatted": "2026-10-08T15:00:04.000Z",
+      "channel": {
+        "id": "6719966800291038214",
+        "name": "Najciekawsze gadżety",
+        "username": "mmigon",
+        "profile_url": "https://www.tiktok.com/@mmigon",
+        "followers": 21942,
+        "following": 3643,
+        "provider_verified": false
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 97.5
+      }
+    },
+    {
+      "seed": "wspolpracareklamowa",
+      "id": "7714310039103687975",
+      "title": "[Współpraca reklamowa] @PhilipsHomeLivingPL  Knedle ze śliwkami, sosem z białej czekolady i czarną porzeczką 😍 Przygotowane w Philips OVI Ultra Megabasket! SteamFry łączy parę z gorącym powietrzem, pozwalając uzyskać dania chrupiące na zewnątrz i soczyste w środku, przy minimalnej ilości tłuszczu i bez wcześniejszego nagrzewania. Przygotujesz w nim też warzywa, mięso, ryby i wypieki. Po gotowaniu SteamClean zmiękcza parą tłuszcz i osady, ułatwiając czyszczenie. 🥔 Knedle: - 500 g ugotowanych, wystudzonych ziemniaków - 200 g mąki pszennej + odrobina do podsypania - 1 jajko - 500 g śliwek - cukier wymieszany z cynamonem — po ¼ łyżeczki do każdej śliwki - bułka tarta i masło do obtoczenia 🤍 Sos z białej czekolady: - 200 ml śmietanki - 200 g białej czekolady 💜 Sos porzeczkowy: - 300 g czarnych porzeczek - 40 g cukru - 1 łyżeczka cynamonu Przygotowanie: - Ziemniaki przeciśnij przez praskę, połącz z mąką i jajkiem. Krótko zagnieć — ciasto powinno odchodzić od dłoni i pozwalać formować kulki. W razie potrzeby podsyp odrobiną mąki. - Usuń pestki ze śliwek. Do każdej wsyp ¼ łyżeczki cukru wymieszanego z cynamonem. Otul ciastem i dokładnie zlep. - Przygotuj knedle w funkcji SteamFry — u mnie zajęło to około 15 minut. Gotowe obtocz w bułce tartej zrumienionej na maśle. - Podgrzej śmietankę, zdejmij z ognia i rozpuść w niej białą czekoladę. - Porzeczki gotuj z cukrem i cynamonem do miękkości, następnie zblenduj. Podawaj knedle z oboma sosami. Zapisz przepis i sprawdź Philips OVI Ultra Megabasket! 🙌 #PhilipsOvi #PhilipsOviUltra #OviMiToZrobi #wspolpracareklamowa #reklama",
+      "views": 454,
+      "likes": 35,
+      "comments": 4,
+      "shares": 0,
+      "bookmarks": 7,
+      "hashtags": [
+        "philipsovi",
+        "philipsoviultra",
+        "ovimitozrobi",
+        "wspolpracareklamowa",
+        "reklama"
+      ],
+      "uploadedAtFormatted": "2026-12-01T18:00:48.000Z",
+      "channel": {
+        "id": "6514197788358611968",
+        "name": "Rozgootowany",
+        "username": "rozgootowany97",
+        "profile_url": "https://www.tiktok.com/@rozgootowany97",
+        "followers": 13026,
+        "following": 713,
+        "provider_verified": false
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 65.0
+      }
+    },
+    {
+      "seed": "wspolpracareklamowa",
+      "id": "7710766494166093088",
+      "title": "Współpraca reklamowa z URGO Dermoestetic Czy są tu mamy, które tak jak ja, już dawno nie przespały całej nocy? 🙈🥹 #wspolpracareklamowa #urgo #glowskincare #agereverse #skincare ",
+      "views": 50967,
+      "likes": 126,
+      "comments": 5,
+      "shares": 1,
+      "bookmarks": 29,
+      "hashtags": [
+        "wspolpracareklamowa",
+        "urgo",
+        "glowskincare",
+        "agereverse",
+        "skincare"
+      ],
+      "uploadedAtFormatted": "2026-11-21T23:12:10.000Z",
+      "channel": {
+        "id": "257022736508735488",
+        "name": "Red Lips",
+        "username": "redlipsmusic",
+        "profile_url": "https://www.tiktok.com/@redlipsmusic",
+        "followers": 16416,
+        "following": 111,
+        "provider_verified": false
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "wspolpracareklamowa",
+      "id": "7710627624615267617",
+      "title": "Witom serdecznie za chwila Barbórka więc dzisoj robiymy Golonka  Więc jak chcecie se sami w doma naszykować taki dobry Golonko to koniecznie musicie zoboczyć tyn film  Zapraszom 😁😃🥰  Współpraca reklamowa z  JELUX Sklep   #Jelux  #współpracareklamowa ",
+      "views": 817181,
+      "likes": 29215,
+      "comments": 350,
+      "shares": 5627,
+      "bookmarks": 3890,
+      "hashtags": [
+        "jelux",
+        "współpracareklamowa"
+      ],
+      "uploadedAtFormatted": "2026-11-21T14:13:19.000Z",
+      "channel": {
+        "id": "140223587390631936",
+        "name": "Pan Babcia",
+        "username": "panbabcia90",
+        "profile_url": "https://www.tiktok.com/@panbabcia90",
+        "followers": 269946,
+        "following": 107,
+        "provider_verified": false
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "wspolpracareklamowa",
+      "id": "7712869424235056417",
+      "title": "Nowe serce mojego stanowiska, czyli Gigabyte Radeon RX 9070 XT Aorus Elite z 16 GB pamięci VRAM. Płynna rozgrywka bez przycięć, komfortowy montaż oraz wydajne chłodzenie Windforce w świetnym designie z personalizowanym podświetleniem RGB. Cały setup idealnie dopełnia 27 calowy monitor OLED z oferty Gigabyte, dzięki któremu można w pełni wykorzystać możliwości tej karty #wspolpracareklamowa #Gigabyte #Aorus #AMDRadeon #gaming",
+      "views": 102007,
+      "likes": 454,
+      "comments": 15,
+      "shares": 122,
+      "bookmarks": 60,
+      "hashtags": [
+        "wspolpracareklamowa",
+        "gigabyte",
+        "aorus",
+        "amdradeon",
+        "gaming"
+      ],
+      "uploadedAtFormatted": "2026-11-27T15:12:38.000Z",
+      "channel": {
+        "id": "52843457572007936",
+        "name": "Paweł ,,PAVLLOO” Szwed",
+        "username": "pavlloo",
+        "profile_url": "https://www.tiktok.com/@pavlloo",
+        "followers": 2446730,
+        "following": 60,
+        "provider_verified": false
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "wspolpracareklamowa",
+      "id": "7712589201014885665",
+      "title": "#wspolpracareklamowa Cenię sobie spokojny trening. 🏋️‍♂️ Pytanie: co gorsze - gaduła na treningu, która nie daje Ci się skupić, czy słuchawki wypadające z ucha? Z JLab Go Sport ANC upieczemy dwie pieczenie na jednym ogniu! 🔥 Aktywna redukcja szumów ANC 🔇 i charakterystyczne, elastyczne zaczepy 💪 pozwolą Ci zamknąć się w swoim świecie i dokończyć trening śpiewająco! 🎶😎 Słuchawki JLab Go Sport ANC możecie kupić na mediaexpert.pl! @JLab  #FeelAlive #MyAlive #JLabAudio #JLabSport  ",
+      "views": 537629,
+      "likes": 321,
+      "comments": 1,
+      "shares": 19,
+      "bookmarks": 36,
+      "hashtags": [
+        "wspolpracareklamowa",
+        "feelalive",
+        "myalive",
+        "jlabaudio",
+        "jlabsport"
+      ],
+      "uploadedAtFormatted": "2026-11-26T21:05:13.000Z",
+      "channel": {
+        "id": "7289206787445343265",
+        "name": "gymsztof",
+        "username": "gymsztof",
+        "profile_url": "https://www.tiktok.com/@gymsztof",
+        "followers": 40676,
+        "following": 191,
+        "provider_verified": false
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "cojem",
+      "id": "7713974580246793505",
+      "title": "Chipsy na obiad ? Jak dla mnie mega rozwiązanie! #obiad #jedzenie #gotowanie #dishupdinnerwithme #cojem ",
+      "views": 69649,
+      "likes": 4159,
+      "comments": 38,
+      "shares": 113,
+      "bookmarks": 260,
+      "hashtags": [
+        "obiad",
+        "jedzenie",
+        "gotowanie",
+        "dishupdinnerwithme",
+        "cojem"
+      ],
+      "uploadedAtFormatted": "2026-11-30T14:41:11.000Z",
+      "channel": {
+        "id": "7342550383367062560",
+        "name": "ja,Roksana",
+        "username": "tutajroksana",
+        "profile_url": "https://www.tiktok.com/@tutajroksana",
+        "followers": 60768,
+        "following": 606,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": {
+        "poiName": "Opole",
+        "address": "Opole, Polônia",
+        "cityName": "",
+        "regionCode": "798544"
+      },
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [
+          "poi_foreign"
+        ],
+        "pl_confidence": 80.0
+      }
+    },
+    {
+      "seed": "cojem",
+      "id": "7713948076892769569",
+      "title": "Co zjadła Bianka w ciągu dnia? 🍣🍪 Długi nas nie było ale przez to, że Bianka teraz je głównie w przedszkolu to nie mam jak nagrywać takich treści. 🫣 #aleksandramarrta #cojem #rozszerzaniediety #rozszerzaniedietybianki #foodbook ",
+      "views": 26670,
+      "likes": 2258,
+      "comments": 50,
+      "shares": 26,
+      "bookmarks": 124,
+      "hashtags": [
+        "aleksandramarrta",
+        "cojem",
+        "rozszerzaniediety",
+        "rozszerzaniedietybianki",
+        "foodbook"
+      ],
+      "uploadedAtFormatted": "2026-11-30T12:58:22.000Z",
+      "channel": {
+        "id": "23932376",
+        "name": "Ola 🤍 ig:aleksandramarrta",
+        "username": "aleksandramarrta",
+        "profile_url": "https://www.tiktok.com/@aleksandramarrta",
+        "followers": 62182,
+        "following": 51,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "cojem",
+      "id": "7709198826606841120",
+      "title": "co jem podczas pracy w biurze 10-18 ✨ żeby nie stracić znowu okresu 🤓 i obiadowy fail… byłam mega wkurzona 🥲 #cojem #foodbook #whatieatinaday #periodrecovery ",
+      "views": 116278,
+      "likes": 6364,
+      "comments": 86,
+      "shares": 14,
+      "bookmarks": 274,
+      "hashtags": [
+        "cojem",
+        "foodbook",
+        "whatieatinaday",
+        "periodrecovery"
+      ],
+      "uploadedAtFormatted": "2026-11-17T17:48:49.000Z",
+      "channel": {
+        "id": "207266687941988352",
+        "name": "ola kowalska",
+        "username": "olvctp",
+        "profile_url": "https://www.tiktok.com/@olvctp",
+        "followers": 38845,
+        "following": 381,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 65.0
+      }
+    },
+    {
+      "seed": "cojem",
+      "id": "7706254342428429600",
+      "title": "co jem w ciągu dnia? tak realistycznie, bez liczenia kalorii 🤓 #cojemwciągudnia #foodbook #whatieatinadayrealistic #cojem #życiebezliczeniakalorii ",
+      "views": 221902,
+      "likes": 9068,
+      "comments": 77,
+      "shares": 82,
+      "bookmarks": 1157,
+      "hashtags": [
+        "cojemwciągudnia",
+        "foodbook",
+        "whatieatinadayrealistic",
+        "cojem",
+        "życiebezliczeniakalorii"
+      ],
+      "uploadedAtFormatted": "2026-11-09T19:22:43.000Z",
+      "channel": {
+        "id": "6532029915238252546",
+        "name": "słodki chaos",
+        "username": "omletbananowy",
+        "profile_url": "https://www.tiktok.com/@omletbananowy",
+        "followers": 17519,
+        "following": 36,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "cojem",
+      "id": "7701041902136593696",
+      "title": "co jem w ciągu dnia nie licząc kalorii? 🤨  #cojemwciągudnia #foodbook #whatieatinadayrealistic #cojem #życiebezliczeniakalorii ",
+      "views": 139548,
+      "likes": 7252,
+      "comments": 40,
+      "shares": 43,
+      "bookmarks": 977,
+      "hashtags": [
+        "cojemwciągudnia",
+        "foodbook",
+        "whatieatinadayrealistic",
+        "cojem",
+        "życiebezliczeniakalorii"
+      ],
+      "uploadedAtFormatted": "2026-10-26T18:15:45.000Z",
+      "channel": {
+        "id": "6532029915238252546",
+        "name": "słodki chaos",
+        "username": "omletbananowy",
+        "profile_url": "https://www.tiktok.com/@omletbananowy",
+        "followers": 17519,
+        "following": 36,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "cojem",
+      "id": "7688802383853358369",
+      "title": "#mandelieulanapoule🌺🌺 #cojem ",
+      "views": 693,
+      "likes": 29,
+      "comments": 1,
+      "shares": 1,
+      "bookmarks": 1,
+      "hashtags": [
+        "mandelieulanapoule🌺🌺",
+        "cojem"
+      ],
+      "uploadedAtFormatted": "2026-09-23T18:40:11.000Z",
+      "channel": {
+        "id": "7491234735579923478",
+        "name": "COJEM",
+        "username": "cojem06",
+        "profile_url": "https://www.tiktok.com/@cojem06",
+        "followers": 110,
+        "following": 0,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [],
+      "pl_evidence": {
+        "strong_signals": [],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 0.0
+      }
+    },
+    {
+      "seed": "cojem",
+      "id": "7688436936435961121",
+      "title": "Le cojem a participé au festival Labaronne le 13 septembre 2026 #mandelieulanapoule🌺🌺 #labaronne #cojem ",
+      "views": 690,
+      "likes": 24,
+      "comments": 0,
+      "shares": 4,
+      "bookmarks": 3,
+      "hashtags": [
+        "mandelieulanapoule🌺🌺",
+        "labaronne",
+        "cojem"
+      ],
+      "uploadedAtFormatted": "2026-09-22T19:02:04.000Z",
+      "channel": {
+        "id": "7491234735579923478",
+        "name": "COJEM",
+        "username": "cojem06",
+        "profile_url": "https://www.tiktok.com/@cojem06",
+        "followers": 110,
+        "following": 0,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": {
+        "poiName": "CÔTE d'AZUR FRANCE",
+        "address": "455 Promenade Des Anglais, Cs 53126, 06200 Nice, France",
+        "cityName": "Nice",
+        "regionCode": "3017382"
+      },
+      "polish_signals": [],
+      "pl_evidence": {
+        "strong_signals": [],
+        "weak_signals": [],
+        "negative_signals": [
+          "poi_foreign"
+        ],
+        "pl_confidence": 0.0
+      }
+    },
+    {
+      "seed": "cojem",
+      "id": "7690167911255690510",
+      "title": "Only girls know the absolute agony happening under that blanket right now… 🥺💔#periodcramps #periodproblems #relatable #girlproblems #pms #cramps #relatablecontent #fyp 1",
+      "views": 2187433,
+      "likes": 7659,
+      "comments": 101,
+      "shares": 556,
+      "bookmarks": 1214,
+      "hashtags": [
+        "periodcramps",
+        "periodproblems",
+        "relatable",
+        "girlproblems",
+        "pms",
+        "cramps",
+        "relatablecontent",
+        "fyp"
+      ],
+      "uploadedAtFormatted": "2026-09-27T11:00:14.000Z",
+      "channel": {
+        "id": "54094629448454144",
+        "name": "sophie",
+        "username": "sfs.sophie",
+        "profile_url": "https://www.tiktok.com/@sfs.sophie",
+        "followers": 459,
+        "following": 68,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [],
+      "pl_evidence": {
+        "strong_signals": [],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 0.0
+      }
+    },
+    {
+      "seed": "cojem",
+      "id": "7700164901041409298",
+      "title": "#foryou #ciganka #pusenje #balkan ",
+      "views": 64246,
+      "likes": 609,
+      "comments": 20,
+      "shares": 525,
+      "bookmarks": 223,
+      "hashtags": [
+        "foryou",
+        "ciganka",
+        "pusenje",
+        "balkan"
+      ],
+      "uploadedAtFormatted": "2026-10-24T09:32:41.000Z",
+      "channel": {
+        "id": "7472841180767978501",
+        "name": "usranidrvojebac",
+        "username": "usranidrvojebac",
+        "profile_url": "https://www.tiktok.com/@usranidrvojebac",
+        "followers": 1828,
+        "following": 0,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [],
+      "pl_evidence": {
+        "strong_signals": [],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 0.0
+      }
+    },
+    {
+      "seed": "cojem",
+      "id": "7682409265746791713",
+      "title": "Co jem w ciągu dnia mieszkając w USA #jedzenie #cojemwciagudnia #jedzeniewusa #amerykanskiejedzenie #dc ",
+      "views": 183582,
+      "likes": 9447,
+      "comments": 114,
+      "shares": 43,
+      "bookmarks": 311,
+      "hashtags": [
+        "jedzenie",
+        "cojemwciagudnia",
+        "jedzeniewusa",
+        "amerykanskiejedzenie",
+        "dc"
+      ],
+      "uploadedAtFormatted": "2026-09-06T13:11:38.000Z",
+      "channel": {
+        "id": "6643448077365395462",
+        "name": "Klaudia Tuğul",
+        "username": "klaudiatugul",
+        "profile_url": "https://www.tiktok.com/@klaudiatugul",
+        "followers": 184270,
+        "following": 284,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "córka",
+      "id": "7707792687210024225",
+      "title": "#PolskiGringo #humor #córka ",
+      "views": 400677,
+      "likes": 27864,
+      "comments": 507,
+      "shares": 9386,
+      "bookmarks": 1645,
+      "hashtags": [
+        "polskigringo",
+        "humor",
+        "córka"
+      ],
+      "uploadedAtFormatted": "2026-11-13T22:52:19.000Z",
+      "channel": {
+        "id": "7023713326723367941",
+        "name": "Polscy Gringos",
+        "username": "polski.gringo",
+        "profile_url": "https://www.tiktok.com/@polski.gringo",
+        "followers": 20232,
+        "following": 829,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "channel_marker_pl",
+        "hashtag_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [
+          "channel_marker_pl",
+          "hashtag_pl",
+          "title_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 100.0
+      }
+    },
+    {
+      "seed": "córka",
+      "id": "7689052521691761953",
+      "title": "Dzisiejszy zbiór materiału nastąpił tylko między 10:30-11:30 🤡 #córka #funnykids #macierzynstwo #dlaciebieforyou ",
+      "views": 188936,
+      "likes": 5765,
+      "comments": 116,
+      "shares": 2828,
+      "bookmarks": 454,
+      "hashtags": [
+        "córka",
+        "funnykids",
+        "macierzynstwo",
+        "dlaciebieforyou"
+      ],
+      "uploadedAtFormatted": "2026-09-24T10:50:52.000Z",
+      "channel": {
+        "id": "6789574041395463174",
+        "name": "jaczylimama 🌸",
+        "username": "_paulinapodyma_",
+        "profile_url": "https://www.tiktok.com/@_paulinapodyma_",
+        "followers": 550,
+        "following": 69,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 65.0
+      }
+    },
+    {
+      "seed": "córka",
+      "id": "7699194719191993633",
+      "title": "Najważniejsza❤️ #córka #dziecko #mamaicórka #miłość #macierzyństwo  ",
+      "views": 20364,
+      "likes": 787,
+      "comments": 20,
+      "shares": 82,
+      "bookmarks": 88,
+      "hashtags": [
+        "córka",
+        "dziecko",
+        "mamaicórka",
+        "miłość",
+        "macierzyństwo"
+      ],
+      "uploadedAtFormatted": "2026-10-21T18:47:46.000Z",
+      "channel": {
+        "id": "6769477799872742405",
+        "name": "twojasensomama",
+        "username": "twojasensomama",
+        "profile_url": "https://www.tiktok.com/@twojasensomama",
+        "followers": 1433,
+        "following": 230,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 65.0
+      }
+    },
+    {
+      "seed": "córka",
+      "id": "7687649962422783265",
+      "title": "To jakiś szalony rocznik, czy tylko u nas? 😂❤️ #toddlerlife #córeczka #humor #funnybaby #jestemmama",
+      "views": 2382986,
+      "likes": 76016,
+      "comments": 1339,
+      "shares": 22656,
+      "bookmarks": 6771,
+      "hashtags": [
+        "toddlerlife",
+        "córeczka",
+        "humor",
+        "funnybaby",
+        "jestemmama"
+      ],
+      "uploadedAtFormatted": "2026-09-20T16:08:12.000Z",
+      "channel": {
+        "id": "7183372363399447557",
+        "name": "kasiadebska_",
+        "username": "kasiadebska_",
+        "profile_url": "https://www.tiktok.com/@kasiadebska_",
+        "followers": 10894,
+        "following": 22,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 65.0
+      }
+    },
+    {
+      "seed": "córka",
+      "id": "7713680920154508546",
+      "title": "#jakamama#taka#corka#",
+      "views": 133005,
+      "likes": 925,
+      "comments": 10,
+      "shares": 249,
+      "bookmarks": 66,
+      "hashtags": [
+        "jakamama",
+        "taka",
+        "corka"
+      ],
+      "uploadedAtFormatted": "2026-11-29T19:41:40.000Z",
+      "channel": {
+        "id": "6890192193022575622",
+        "name": "Roksana | Mentoring Kobiet",
+        "username": "roksanapurowska",
+        "profile_url": "https://www.tiktok.com/@roksanapurowska",
+        "followers": 12138,
+        "following": 11,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [],
+      "pl_evidence": {
+        "strong_signals": [],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 0.0
+      }
+    },
+    {
+      "seed": "córka",
+      "id": "7691367948111416609",
+      "title": "🩷 #mom#momtok#córka#daughter#baby  ",
+      "views": 208942,
+      "likes": 11911,
+      "comments": 279,
+      "shares": 2521,
+      "bookmarks": 1089,
+      "hashtags": [
+        "mom",
+        "momtok",
+        "córka",
+        "daughter",
+        "baby"
+      ],
+      "uploadedAtFormatted": "2026-09-30T16:35:55.000Z",
+      "channel": {
+        "id": "90300913306730496",
+        "name": "Ulczii",
+        "username": "ulapietrasik",
+        "profile_url": "https://www.tiktok.com/@ulapietrasik",
+        "followers": 1624,
+        "following": 461,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 65.0
+      }
+    },
+    {
+      "seed": "córka",
+      "id": "7694623872917736737",
+      "title": "#tata #córka #daughter #father #Love ",
+      "views": 132315,
+      "likes": 9294,
+      "comments": 706,
+      "shares": 405,
+      "bookmarks": 355,
+      "hashtags": [
+        "tata",
+        "córka",
+        "daughter",
+        "father",
+        "love"
+      ],
+      "uploadedAtFormatted": "2026-10-09T11:10:37.000Z",
+      "channel": {
+        "id": "7666505541426955286",
+        "name": "TataICórka",
+        "username": "fatherdaughterr",
+        "profile_url": "https://www.tiktok.com/@fatherdaughterr",
+        "followers": 13050,
+        "following": 3,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    },
+    {
+      "seed": "córka",
+      "id": "7713288274114055463",
+      "title": "Tata wymiata na parkiecie z córką na jej weselu 😍 #wesele #pannamloda #dance ",
+      "views": 314766,
+      "likes": 4847,
+      "comments": 116,
+      "shares": 345,
+      "bookmarks": 357,
+      "hashtags": [
+        "wesele",
+        "pannamloda",
+        "dance"
+      ],
+      "uploadedAtFormatted": "2026-11-28T18:17:57.000Z",
+      "channel": {
+        "id": "7704429766476530710",
+        "name": "polskaclubbing",
+        "username": "polskaclubbing",
+        "profile_url": "https://www.tiktok.com/@polskaclubbing",
+        "followers": 386,
+        "following": 28,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [
+        "channel_marker_pl",
+        "polish_text"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text"
+        ],
+        "weak_signals": [
+          "channel_marker_pl"
+        ],
+        "negative_signals": [],
+        "pl_confidence": 72.5
+      }
+    },
+    {
+      "seed": "córka",
+      "id": "7712425413963713814",
+      "title": "#mama#córka#viral#dlaciebie❤️#kochammojecorki❤️❤️❤️   ",
+      "views": 162120,
+      "likes": 1390,
+      "comments": 66,
+      "shares": 7027,
+      "bookmarks": 374,
+      "hashtags": [
+        "mama",
+        "córka",
+        "viral",
+        "dlaciebie❤️",
+        "kochammojecorki❤️❤️❤️"
+      ],
+      "uploadedAtFormatted": "2026-11-26T10:29:46.000Z",
+      "channel": {
+        "id": "6571429640236744709",
+        "name": "Daria",
+        "username": "dariadenis7",
+        "profile_url": "https://www.tiktok.com/@dariadenis7",
+        "followers": 144,
+        "following": 164,
+        "provider_verified": true
+      },
+      "subtitle_languages": [],
+      "poi": null,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 65.0
+      }
+    },
+    {
+      "seed": "córka",
+      "id": "7711698075592559905",
+      "title": "Jedyna słuszna relacja taty na świąteczną niespodziankę przygotowaną przez córkę 🥹🥰 #tatoicórka #córeczka #5latka ",
+      "views": 39214,
+      "likes": 1690,
+      "comments": 12,
+      "shares": 263,
+      "bookmarks": 103,
+      "hashtags": [
+        "tatoicórka",
+        "córeczka",
+        "5latka"
+      ],
+      "uploadedAtFormatted": "2026-11-24T11:27:15.000Z",
+      "channel": {
+        "id": "6534720460297360399",
+        "name": "patrycjagieracka",
+        "username": "patrycjagieracka",
+        "profile_url": "https://www.tiktok.com/@patrycjagieracka",
+        "followers": 47018,
+        "following": 27,
+        "provider_verified": true
+      },
+      "subtitle_languages": [
+        "pl"
+      ],
+      "poi": null,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "pl_evidence": {
+        "strong_signals": [
+          "polish_text",
+          "subtitle_pl"
+        ],
+        "weak_signals": [],
+        "negative_signals": [],
+        "pl_confidence": 90.0
+      }
+    }
+  ]
 }
