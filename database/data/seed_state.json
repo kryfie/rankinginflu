@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-03T03:50:46.729514+00:00",
+  "updated_at": "2026-12-05T13:21:58.997944+00:00",
   "bootstrap_target": 250,
   "results_per_seed": 20,
   "max_queries_per_run": 25,
@@ -4796,20 +4796,20 @@
     {
       "index": 266,
       "seed": "deser",
-      "status": "productive",
-      "attempts": 1,
+      "status": "provider_blocked",
+      "attempts": 2,
       "successful_scans": 1,
-      "demo_only_count": 0,
+      "demo_only_count": 1,
       "provider_error_count": 0,
       "accepted_total": 6,
       "new_creators_total": 1,
-      "last_run_at": "2026-10-05T11:42:44.678538+00:00",
+      "last_run_at": "2026-12-05T13:21:58.997944+00:00",
       "last_successful_at": "2026-10-05T11:42:44.678538+00:00",
-      "next_due_at": "2026-12-04T11:42:44.678538+00:00",
-      "last_status": "productive",
-      "last_accepted": 6,
-      "last_new_creators": 1,
-      "last_new_rate": 0.1667
+      "next_due_at": "2026-12-06T13:21:58.997944+00:00",
+      "last_status": "demo_only",
+      "last_accepted": 0,
+      "last_new_creators": 0,
+      "last_new_rate": 0.0
     },
     {
       "index": 267,
