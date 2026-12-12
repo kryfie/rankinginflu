@@ -1,8 +1,8 @@
 {
   "meta": {
     "purpose": "Queue for authoritative profile enrichment",
-    "count": 4532,
-    "updated_at": "2026-12-12T03:20:10.944825+00:00",
+    "count": 4538,
+    "updated_at": "2026-12-12T04:18:55.450545+00:00",
     "discovery_filter_version": "v4-strong-pl-evidence",
     "related_mentions_enabled": true
   },
@@ -719,7 +719,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -2250,7 +2250,7 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -3740,7 +3740,7 @@
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -5592,7 +5592,7 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -5842,7 +5842,7 @@
       ],
       "last_discovered_at": "2026-10-06T11:17:30.032862+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -6022,7 +6022,7 @@
       ],
       "last_discovered_at": "2026-10-06T11:17:30.032862+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -6866,7 +6866,7 @@
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -8103,10 +8103,9 @@
         "promocje"
       ],
       "last_discovered_at": "2026-10-14T09:31:48.018598+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "lolpl",
@@ -9003,7 +9002,7 @@
       ],
       "last_discovered_at": "2026-10-15T09:09:37.684467+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -9029,10 +9028,9 @@
         "foodie polska"
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "galeria.krakowska",
@@ -9054,10 +9052,9 @@
         "dzień z życia polska"
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "zielewgarnku",
@@ -9080,10 +9077,9 @@
         "święta"
       ],
       "last_discovered_at": "2026-10-07T11:05:28.425729+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "konradniznik",
@@ -9105,10 +9101,9 @@
         "prawo"
       ],
       "last_discovered_at": "2026-10-11T10:50:06.830450+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "adi.korkuje",
@@ -9131,10 +9126,9 @@
         "polska edukacja"
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "auchan.pl",
@@ -9157,10 +9151,9 @@
         "przepisy polska"
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "johnwick_3city",
@@ -9182,10 +9175,9 @@
         "ludzie"
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "zu.wis",
@@ -9207,10 +9199,9 @@
         "rodzina polska"
       ],
       "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "adrianwalkalone",
@@ -9242,10 +9233,9 @@
         "życie"
       ],
       "last_discovered_at": "2026-10-09T11:20:25.769186+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "irynaidamian",
@@ -9267,10 +9257,9 @@
         "lifestyle polska"
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "infolinia2",
@@ -9292,10 +9281,9 @@
         "polityka"
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "nudy_z_zycia",
@@ -9317,10 +9305,9 @@
         "makeup polska"
       ],
       "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "ewelinkie_",
@@ -9342,10 +9329,9 @@
         "gofry"
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "vitalianus33",
@@ -9367,10 +9353,9 @@
         "życie"
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "z_wersalki_spadali",
@@ -9393,10 +9378,9 @@
         "las"
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "saway.official",
@@ -9419,10 +9403,9 @@
         "stylizacje polska"
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "kinqaponiatowska",
@@ -9446,10 +9429,9 @@
         "wspomnienia"
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "strazak_w_policji",
@@ -9471,10 +9453,9 @@
         "bezpieczeństwo"
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "mytujemy",
@@ -9497,10 +9478,9 @@
         "reklama"
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "dr.oetker_polska",
@@ -9524,10 +9504,9 @@
         "wypieki"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "julivire",
@@ -9551,10 +9530,9 @@
         "taniekosmetyki"
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "pier_dolle",
@@ -9576,10 +9554,9 @@
         "stand up polska"
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "kamilwarzocha",
@@ -9603,10 +9580,9 @@
         "siłownia polska"
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "salicylanka",
@@ -9629,10 +9605,9 @@
         "wakacje"
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "magda.skin",
@@ -9655,10 +9630,9 @@
         "taniekosmetyki"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "wika.dunajj",
@@ -9680,10 +9654,9 @@
         "buty polska"
       ],
       "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "polskawieszhumorem",
@@ -9717,7 +9690,7 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -9743,10 +9716,9 @@
         "smartfony polska"
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "kosmetolog_kinia",
@@ -9768,10 +9740,9 @@
         "pielęgnacja"
       ],
       "last_discovered_at": "2026-10-04T10:35:32.866256+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "aneta_jaworecka",
@@ -9793,10 +9764,9 @@
         "urlop"
       ],
       "last_discovered_at": "2026-10-08T11:22:48.849537+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "paniodgara",
@@ -9818,10 +9788,9 @@
         "szarlotka"
       ],
       "last_discovered_at": "2026-10-14T09:31:48.018598+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "darkskies_media",
@@ -9847,10 +9816,9 @@
         "śmieszne polska"
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "klatt.ania",
@@ -9872,10 +9840,9 @@
         "moda polska tiktok"
       ],
       "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "pan.tutaj",
@@ -9897,10 +9864,9 @@
         "paliwo"
       ],
       "last_discovered_at": "2026-10-07T11:05:28.425729+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "victoria.dudarchyk",
@@ -9922,10 +9888,9 @@
         "podróże po polsce"
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "dobronianka",
@@ -9951,10 +9916,9 @@
         "łódź"
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "posel.mejza",
@@ -9976,10 +9940,9 @@
         "kabaret polska"
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "blonde.skin",
@@ -10001,10 +9964,9 @@
         "kosmetyki polska"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "baldygakarolina",
@@ -10026,10 +9988,9 @@
         "historia polska"
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "obronatradycji00",
@@ -10051,10 +10012,9 @@
         "nawrocki"
       ],
       "last_discovered_at": "2026-10-05T11:30:31.063084+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "djspider2000",
@@ -10078,10 +10038,9 @@
         "pasja"
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "babciajadzia_pl",
@@ -10105,10 +10064,9 @@
         "jabłka"
       ],
       "last_discovered_at": "2026-10-19T09:55:12.688632+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "realanns",
@@ -10283,7 +10241,7 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -10483,7 +10441,7 @@
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -10509,7 +10467,7 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -11146,7 +11104,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -12092,7 +12050,7 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -12959,7 +12917,7 @@
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -14566,7 +14524,7 @@
       ],
       "last_discovered_at": "2026-10-18T08:51:46.679046+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -14590,7 +14548,7 @@
       ],
       "last_discovered_at": "2026-10-06T11:17:30.032862+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -15332,7 +15290,7 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -15459,7 +15417,7 @@
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -16424,7 +16382,7 @@
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -16959,7 +16917,7 @@
       ],
       "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -18290,10 +18248,9 @@
         "język angielski polska"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "galeriamlociny",
@@ -18314,10 +18271,9 @@
         "zakupy"
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "hiimadk",
@@ -18338,10 +18294,9 @@
         "fortnite polska"
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "wuja_adi",
@@ -18362,10 +18317,9 @@
         "aplikacje polska"
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "tolpa_mniej_wiecej",
@@ -18387,10 +18341,9 @@
         "tech polska"
       ],
       "last_discovered_at": "2026-10-08T11:22:48.849537+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "brankopedia",
@@ -18411,10 +18364,9 @@
         "piłkanożna"
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "martyna.bokuniewicz",
@@ -18436,10 +18388,9 @@
         "rossmannpolska"
       ],
       "last_discovered_at": "2026-10-05T11:30:31.063084+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "czlowiekodjedzenia",
@@ -18460,10 +18411,9 @@
         "pizza polska"
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "nat.grochal",
@@ -18484,10 +18434,9 @@
         "polska finanse"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:30:19.705292+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "ApifyEnrichmentError: Could not read profile Actor run 1cLtWwHTY92D729q7: HTTP 502\n<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n"
+      "status": "enriched",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
       "username": "papito.energy",
@@ -18509,7 +18458,7 @@
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18533,7 +18482,7 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18556,7 +18505,7 @@
       ],
       "last_discovered_at": "2026-10-05T11:30:31.063084+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18579,7 +18528,7 @@
       ],
       "last_discovered_at": "2026-10-16T09:02:27.125524+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -18603,7 +18552,7 @@
       ],
       "last_discovered_at": "2026-10-02T09:41:36.657099+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18626,7 +18575,7 @@
       ],
       "last_discovered_at": "2026-10-01T18:03:23.783059+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18649,7 +18598,7 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18677,7 +18626,7 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18700,7 +18649,7 @@
       ],
       "last_discovered_at": "2026-10-08T11:22:48.849537+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18724,7 +18673,7 @@
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18747,7 +18696,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18770,7 +18719,7 @@
       ],
       "last_discovered_at": "2026-10-04T10:35:32.866256+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18793,7 +18742,7 @@
       ],
       "last_discovered_at": "2026-10-02T09:41:36.657099+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18818,7 +18767,7 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18841,7 +18790,7 @@
       ],
       "last_discovered_at": "2026-10-01T16:06:49.709173+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18864,7 +18813,7 @@
       ],
       "last_discovered_at": "2026-10-05T11:30:31.063084+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18887,7 +18836,7 @@
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18910,7 +18859,7 @@
       ],
       "last_discovered_at": "2026-10-05T11:30:31.063084+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18933,7 +18882,7 @@
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18956,7 +18905,7 @@
       ],
       "last_discovered_at": "2026-10-11T10:50:06.830450+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -18979,7 +18928,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19025,7 +18974,7 @@
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19048,7 +18997,7 @@
       ],
       "last_discovered_at": "2026-10-18T08:51:46.679046+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19072,7 +19021,7 @@
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19098,7 +19047,7 @@
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19121,7 +19070,7 @@
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19144,7 +19093,7 @@
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19167,7 +19116,7 @@
       ],
       "last_discovered_at": "2026-10-05T11:30:31.063084+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19192,7 +19141,7 @@
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19215,7 +19164,7 @@
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19238,7 +19187,7 @@
       ],
       "last_discovered_at": "2026-10-16T09:02:27.125524+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19261,7 +19210,7 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19284,7 +19233,7 @@
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19308,7 +19257,7 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19331,7 +19280,7 @@
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19354,7 +19303,7 @@
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19378,7 +19327,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19401,7 +19350,7 @@
       ],
       "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19424,7 +19373,7 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19447,7 +19396,7 @@
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19472,7 +19421,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19496,7 +19445,7 @@
       ],
       "last_discovered_at": "2026-10-13T11:49:34.721144+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19519,7 +19468,7 @@
       ],
       "last_discovered_at": "2026-10-07T11:05:28.425729+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19543,7 +19492,7 @@
       ],
       "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19567,7 +19516,7 @@
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19590,7 +19539,7 @@
       ],
       "last_discovered_at": "2026-10-17T08:34:24.139328+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19613,7 +19562,7 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -19638,7 +19587,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19662,7 +19611,7 @@
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19685,7 +19634,7 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19708,7 +19657,7 @@
       ],
       "last_discovered_at": "2026-10-09T11:20:25.769186+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -19732,7 +19681,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19755,7 +19704,7 @@
       ],
       "last_discovered_at": "2026-10-12T12:00:31.933117+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19778,7 +19727,7 @@
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19801,7 +19750,7 @@
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19824,7 +19773,7 @@
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19852,7 +19801,7 @@
       ],
       "last_discovered_at": "2026-10-16T09:02:27.125524+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19875,7 +19824,7 @@
       ],
       "last_discovered_at": "2026-10-06T11:17:30.032862+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19898,7 +19847,7 @@
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19921,7 +19870,7 @@
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19944,7 +19893,7 @@
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19971,7 +19920,7 @@
       ],
       "last_discovered_at": "2026-12-01T22:40:29.919360+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -19994,7 +19943,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20017,7 +19966,7 @@
       ],
       "last_discovered_at": "2026-10-10T10:37:28.620033+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20042,7 +19991,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20065,7 +20014,7 @@
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20091,7 +20040,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20114,7 +20063,7 @@
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20137,7 +20086,7 @@
       ],
       "last_discovered_at": "2026-10-16T09:02:27.125524+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20160,7 +20109,7 @@
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20183,7 +20132,7 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20207,7 +20156,7 @@
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20230,7 +20179,7 @@
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20253,7 +20202,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20276,7 +20225,7 @@
       ],
       "last_discovered_at": "2026-10-01T18:03:23.783059+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20300,7 +20249,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20323,7 +20272,7 @@
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20348,7 +20297,7 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20371,7 +20320,7 @@
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20394,7 +20343,7 @@
       ],
       "last_discovered_at": "2026-10-16T09:02:27.125524+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20416,7 +20365,7 @@
       ],
       "last_discovered_at": "2026-10-09T11:20:25.769186+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20443,7 +20392,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20465,7 +20414,7 @@
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20492,7 +20441,7 @@
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20515,7 +20464,7 @@
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20538,7 +20487,7 @@
       ],
       "last_discovered_at": "2026-10-02T09:41:36.657099+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20565,7 +20514,7 @@
       ],
       "last_discovered_at": "2026-12-01T22:40:29.919360+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20589,7 +20538,7 @@
       ],
       "last_discovered_at": "2026-10-01T16:06:49.709173+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20612,7 +20561,7 @@
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20636,7 +20585,7 @@
       ],
       "last_discovered_at": "2026-10-15T09:09:37.684467+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20658,7 +20607,7 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20680,7 +20629,7 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -20705,7 +20654,7 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -21495,7 +21444,7 @@
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -21919,7 +21868,7 @@
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -21966,7 +21915,7 @@
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-12-04T08:06:22.073923+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -28294,7 +28243,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -29649,7 +29598,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -31016,7 +30965,7 @@
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
       "enrichment_error": "No public profile/post rows returned."
     },
@@ -31688,7 +31637,7 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-10-14T10:34:40.741588+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -31711,7 +31660,7 @@
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-10-14T10:34:40.741588+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -31737,7 +31686,7 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-10-14T10:34:40.741588+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -31759,7 +31708,7 @@
       ],
       "last_discovered_at": "2026-10-05T11:30:31.063084+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-10-14T10:34:40.741588+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -31782,7 +31731,7 @@
       ],
       "last_discovered_at": "2026-10-14T09:31:48.018598+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-10-08T12:23:29.767620+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -31804,7 +31753,7 @@
       ],
       "last_discovered_at": "2026-10-01T18:03:23.783059+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-10-14T10:34:40.741588+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -31826,7 +31775,7 @@
       ],
       "last_discovered_at": "2026-10-17T08:34:24.139328+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-10-17T09:07:27.917497+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -31848,9 +31797,10 @@
         "wlosy"
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-10-14T10:34:40.741588+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "No public profile/post rows returned."
     },
     {
       "username": "szymon.wojdyla",
@@ -31873,7 +31823,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enriched",
-      "last_profile_scan_at": "2026-10-14T10:34:40.741588+00:00",
+      "last_profile_scan_at": "2026-12-12T04:18:55.450545+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts"
     },
     {
@@ -33401,7 +33351,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -36524,7 +36474,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -42606,7 +42556,7 @@
       ],
       "last_discovered_at": "2026-10-12T12:00:31.933117+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -45900,7 +45850,7 @@
       ],
       "last_discovered_at": "2026-10-11T10:50:06.830450+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -46391,7 +46341,7 @@
       ],
       "last_discovered_at": "2026-12-01T22:40:29.919360+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -48885,7 +48835,7 @@
       ],
       "last_discovered_at": "2026-10-02T10:38:38.762252+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -50157,7 +50107,7 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -50707,7 +50657,7 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -51324,7 +51274,7 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -56818,7 +56768,7 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -57318,7 +57268,7 @@
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -57404,7 +57354,7 @@
       ],
       "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -63350,7 +63300,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -63370,7 +63320,7 @@
       ],
       "last_discovered_at": "2026-10-12T12:00:31.933117+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -67332,7 +67282,7 @@
       ],
       "last_discovered_at": "2026-10-11T10:50:06.830450+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -68345,7 +68295,7 @@
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -68673,7 +68623,7 @@
       ],
       "last_discovered_at": "2026-10-19T09:55:12.688632+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -68838,7 +68788,7 @@
       ],
       "last_discovered_at": "2026-10-04T10:35:32.866256+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -68918,7 +68868,7 @@
       ],
       "last_discovered_at": "2026-10-04T10:35:32.866256+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -69320,7 +69270,7 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-11T21:07:53.747609+00:00",
+      "last_profile_scan_at": "2026-12-12T03:44:59.940858+00:00",
       "enrichment_error": "No public profile/post rows returned."
     },
     {
@@ -100458,6 +100408,122 @@
       "related_score": 6.0,
       "related_source_creators": [
         "xmarcok"
+      ]
+    },
+    {
+      "username": "halotupolsat",
+      "tiktok_id": null,
+      "priority": 4533,
+      "discovery_followers": null,
+      "polish_signals": [],
+      "polish_strong_signals": [],
+      "discovery_pl_confidence": null,
+      "found_by": [
+        "related_mentions"
+      ],
+      "last_discovered_at": "2026-12-12T03:45:49.539234+00:00",
+      "status": "pending_profile_scan",
+      "source": "related_mentions",
+      "related_score": 11.0,
+      "related_source_creators": [
+        "dobronianka",
+        "katarzyna.pieczynska"
+      ]
+    },
+    {
+      "username": "uniqloeurope",
+      "tiktok_id": null,
+      "priority": 4534,
+      "discovery_followers": null,
+      "polish_signals": [],
+      "polish_strong_signals": [],
+      "discovery_pl_confidence": null,
+      "found_by": [
+        "related_mentions"
+      ],
+      "last_discovered_at": "2026-12-12T03:45:49.539234+00:00",
+      "status": "pending_profile_scan",
+      "source": "related_mentions",
+      "related_score": 11.0,
+      "related_source_creators": [
+        "elifstachera",
+        "wuja_adi"
+      ]
+    },
+    {
+      "username": "ikonymotoryzacji",
+      "tiktok_id": null,
+      "priority": 4535,
+      "discovery_followers": null,
+      "polish_signals": [],
+      "polish_strong_signals": [],
+      "discovery_pl_confidence": null,
+      "found_by": [
+        "related_mentions"
+      ],
+      "last_discovered_at": "2026-12-12T03:45:49.539234+00:00",
+      "status": "pending_profile_scan",
+      "source": "related_mentions",
+      "related_score": 6.0,
+      "related_source_creators": [
+        "pan.tutaj"
+      ]
+    },
+    {
+      "username": "moda_na_farmapol",
+      "tiktok_id": null,
+      "priority": 4536,
+      "discovery_followers": null,
+      "polish_signals": [],
+      "polish_strong_signals": [],
+      "discovery_pl_confidence": null,
+      "found_by": [
+        "related_mentions"
+      ],
+      "last_discovered_at": "2026-12-12T03:45:49.539234+00:00",
+      "status": "pending_profile_scan",
+      "source": "related_mentions",
+      "related_score": 6.0,
+      "related_source_creators": [
+        "martyna.bokuniewicz"
+      ]
+    },
+    {
+      "username": "miesnapaczka.pl",
+      "tiktok_id": null,
+      "priority": 4537,
+      "discovery_followers": null,
+      "polish_signals": [],
+      "polish_strong_signals": [],
+      "discovery_pl_confidence": null,
+      "found_by": [
+        "related_mentions"
+      ],
+      "last_discovered_at": "2026-12-12T03:45:49.539234+00:00",
+      "status": "pending_profile_scan",
+      "source": "related_mentions",
+      "related_score": 6.0,
+      "related_source_creators": [
+        "paniodgara"
+      ]
+    },
+    {
+      "username": "drmartens",
+      "tiktok_id": null,
+      "priority": 4538,
+      "discovery_followers": null,
+      "polish_signals": [],
+      "polish_strong_signals": [],
+      "discovery_pl_confidence": null,
+      "found_by": [
+        "related_mentions"
+      ],
+      "last_discovered_at": "2026-12-12T03:45:49.539234+00:00",
+      "status": "pending_profile_scan",
+      "source": "related_mentions",
+      "related_score": 6.0,
+      "related_source_creators": [
+        "wuja_adi"
       ]
     }
   ]
