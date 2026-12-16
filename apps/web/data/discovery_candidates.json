@@ -1,15 +1,19 @@
 {
   "meta": {
     "latest_run": {
-      "run_at": "2026-12-13T19:06:29.528217+00:00",
+      "run_at": "2026-12-16T00:23:30.273571+00:00",
       "actor": "apidojo~tiktok-scraper-api",
       "filterVersion": "v4-strong-pl-evidence",
       "seedIndices": [
-        478
+        568,
+        548,
+        550
       ],
-      "startSeed": 478,
+      "startSeed": 568,
       "seeds_requested": [
-        "nfz"
+        "wspolpracareklamowa",
+        "wiadomosci",
+        "nowosc"
       ],
       "seeds_completed": [],
       "resultsPerSeed": 20,
@@ -25,7 +29,27 @@
       },
       "per_seed": [
         {
-          "seed": "nfz",
+          "seed": "wspolpracareklamowa",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "wiadomosci",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "nowosc",
           "rows_returned": 10,
           "usable_posts": 0,
           "demo_rows": 10,
@@ -43,7 +67,7 @@
     },
     "registry_count": 3113,
     "eligible_count": 3110,
-    "updated_at": "2026-12-13T19:06:29.528217+00:00"
+    "updated_at": "2026-12-16T00:23:30.273571+00:00"
   },
   "creators": [
     {
