@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T00:23:38.293965+00:00",
+  "updated_at": "2026-12-18T10:34:22.845186+00:00",
   "bootstrap_target": 250,
   "results_per_seed": 20,
   "max_queries_per_run": 25,
@@ -10862,20 +10862,20 @@
     {
       "index": 603,
       "seed": "ciekawe",
-      "status": "productive",
-      "attempts": 1,
+      "status": "provider_blocked",
+      "attempts": 2,
       "successful_scans": 1,
-      "demo_only_count": 0,
+      "demo_only_count": 1,
       "provider_error_count": 0,
       "accepted_total": 10,
       "new_creators_total": 1,
-      "last_run_at": "2026-10-19T09:57:49.803792+00:00",
+      "last_run_at": "2026-12-18T10:34:22.845186+00:00",
       "last_successful_at": "2026-10-19T09:57:49.803792+00:00",
-      "next_due_at": "2026-12-18T09:57:49.803792+00:00",
-      "last_status": "productive",
-      "last_accepted": 10,
-      "last_new_creators": 1,
-      "last_new_rate": 0.1
+      "next_due_at": "2026-12-19T10:34:22.845186+00:00",
+      "last_status": "demo_only",
+      "last_accepted": 0,
+      "last_new_creators": 0,
+      "last_new_rate": 0.0
     },
     {
       "index": 604,

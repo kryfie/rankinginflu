@@ -1,18 +1,14 @@
 {
   "meta": {
-    "run_at": "2026-12-16T00:23:30.273571+00:00",
+    "run_at": "2026-12-18T10:34:20.413741+00:00",
     "actor": "apidojo~tiktok-scraper-api",
     "filterVersion": "v4-strong-pl-evidence",
     "seedIndices": [
-      568,
-      548,
-      550
+      603
     ],
-    "startSeed": 568,
+    "startSeed": 603,
     "seeds_requested": [
-      "wspolpracareklamowa",
-      "wiadomosci",
-      "nowosc"
+      "ciekawe"
     ],
     "seeds_completed": [],
     "resultsPerSeed": 20,
@@ -28,27 +24,7 @@
     },
     "per_seed": [
       {
-        "seed": "wspolpracareklamowa",
-        "rows_returned": 10,
-        "usable_posts": 0,
-        "demo_rows": 10,
-        "status": "demo_only",
-        "accepted_candidates": 0,
-        "new_candidates": 0,
-        "known_or_cross_seed_candidates": 0
-      },
-      {
-        "seed": "wiadomosci",
-        "rows_returned": 10,
-        "usable_posts": 0,
-        "demo_rows": 10,
-        "status": "demo_only",
-        "accepted_candidates": 0,
-        "new_candidates": 0,
-        "known_or_cross_seed_candidates": 0
-      },
-      {
-        "seed": "nowosc",
+        "seed": "ciekawe",
         "rows_returned": 10,
         "usable_posts": 0,
         "demo_rows": 10,
