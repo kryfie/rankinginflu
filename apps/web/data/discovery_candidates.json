@@ -1,19 +1,15 @@
 {
   "meta": {
     "latest_run": {
-      "run_at": "2026-12-20T10:09:37.298661+00:00",
+      "run_at": "2026-12-21T11:50:38.691268+00:00",
       "actor": "apidojo~tiktok-scraper-api",
       "filterVersion": "v4-strong-pl-evidence",
       "seedIndices": [
-        13,
-        105,
-        136
+        41
       ],
-      "startSeed": 13,
+      "startSeed": 41,
       "seeds_requested": [
-        "polska muzyka",
-        "podróże polska",
-        "jedzenie"
+        "fryzury polska"
       ],
       "seeds_completed": [],
       "resultsPerSeed": 20,
@@ -29,27 +25,7 @@
       },
       "per_seed": [
         {
-          "seed": "polska muzyka",
-          "rows_returned": 10,
-          "usable_posts": 0,
-          "demo_rows": 10,
-          "status": "demo_only",
-          "accepted_candidates": 0,
-          "new_candidates": 0,
-          "known_or_cross_seed_candidates": 0
-        },
-        {
-          "seed": "podróże polska",
-          "rows_returned": 10,
-          "usable_posts": 0,
-          "demo_rows": 10,
-          "status": "demo_only",
-          "accepted_candidates": 0,
-          "new_candidates": 0,
-          "known_or_cross_seed_candidates": 0
-        },
-        {
-          "seed": "jedzenie",
+          "seed": "fryzury polska",
           "rows_returned": 10,
           "usable_posts": 0,
           "demo_rows": 10,
@@ -67,7 +43,7 @@
     },
     "registry_count": 3113,
     "eligible_count": 3110,
-    "updated_at": "2026-12-20T10:09:37.298661+00:00"
+    "updated_at": "2026-12-21T11:50:38.691268+00:00"
   },
   "creators": [
     {

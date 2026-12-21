@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T10:09:48.395629+00:00",
+  "updated_at": "2026-12-21T11:50:41.125629+00:00",
   "bootstrap_target": 250,
   "results_per_seed": 20,
   "max_queries_per_run": 25,
@@ -746,20 +746,20 @@
     {
       "index": 41,
       "seed": "fryzury polska",
-      "status": "productive",
-      "attempts": 2,
+      "status": "provider_blocked",
+      "attempts": 3,
       "successful_scans": 2,
-      "demo_only_count": 0,
+      "demo_only_count": 1,
       "provider_error_count": 0,
       "accepted_total": 13,
       "new_creators_total": 8,
-      "last_run_at": "2026-10-22T09:28:20.459558+00:00",
+      "last_run_at": "2026-12-21T11:50:41.125629+00:00",
       "last_successful_at": "2026-10-22T09:28:20.459558+00:00",
-      "next_due_at": "2026-12-21T09:28:20.459558+00:00",
-      "last_status": "productive",
-      "last_accepted": 6,
-      "last_new_creators": 1,
-      "last_new_rate": 0.1667
+      "next_due_at": "2026-12-22T11:50:41.125629+00:00",
+      "last_status": "demo_only",
+      "last_accepted": 0,
+      "last_new_creators": 0,
+      "last_new_rate": 0.0
     },
     {
       "index": 42,
