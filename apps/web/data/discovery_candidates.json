@@ -1,15 +1,17 @@
 {
   "meta": {
     "latest_run": {
-      "run_at": "2026-12-21T11:50:38.691268+00:00",
+      "run_at": "2026-12-22T11:38:45.793524+00:00",
       "actor": "apidojo~tiktok-scraper-api",
       "filterVersion": "v4-strong-pl-evidence",
       "seedIndices": [
-        41
+        328,
+        347
       ],
-      "startSeed": 41,
+      "startSeed": 328,
       "seeds_requested": [
-        "fryzury polska"
+        "wojna",
+        "miłość"
       ],
       "seeds_completed": [],
       "resultsPerSeed": 20,
@@ -25,7 +27,17 @@
       },
       "per_seed": [
         {
-          "seed": "fryzury polska",
+          "seed": "wojna",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "miłość",
           "rows_returned": 10,
           "usable_posts": 0,
           "demo_rows": 10,
@@ -43,7 +55,7 @@
     },
     "registry_count": 3113,
     "eligible_count": 3110,
-    "updated_at": "2026-12-21T11:50:38.691268+00:00"
+    "updated_at": "2026-12-22T11:38:45.793524+00:00"
   },
   "creators": [
     {
