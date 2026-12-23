@@ -1,17 +1,17 @@
 {
   "meta": {
     "latest_run": {
-      "run_at": "2026-12-22T11:38:45.793524+00:00",
+      "run_at": "2026-12-23T11:29:39.001227+00:00",
       "actor": "apidojo~tiktok-scraper-api",
       "filterVersion": "v4-strong-pl-evidence",
       "seedIndices": [
-        328,
-        347
+        129,
+        301
       ],
-      "startSeed": 328,
+      "startSeed": 129,
       "seeds_requested": [
-        "wojna",
-        "miłość"
+        "pieniądze polska",
+        "afera"
       ],
       "seeds_completed": [],
       "resultsPerSeed": 20,
@@ -27,7 +27,7 @@
       },
       "per_seed": [
         {
-          "seed": "wojna",
+          "seed": "pieniądze polska",
           "rows_returned": 10,
           "usable_posts": 0,
           "demo_rows": 10,
@@ -37,7 +37,7 @@
           "known_or_cross_seed_candidates": 0
         },
         {
-          "seed": "miłość",
+          "seed": "afera",
           "rows_returned": 10,
           "usable_posts": 0,
           "demo_rows": 10,
@@ -55,7 +55,7 @@
     },
     "registry_count": 3113,
     "eligible_count": 3110,
-    "updated_at": "2026-12-22T11:38:45.793524+00:00"
+    "updated_at": "2026-12-23T11:29:39.001227+00:00"
   },
   "creators": [
     {
