@@ -1,17 +1,15 @@
 {
   "meta": {
     "latest_run": {
-      "run_at": "2026-12-23T11:29:39.001227+00:00",
+      "run_at": "2026-12-24T11:29:33.737389+00:00",
       "actor": "apidojo~tiktok-scraper-api",
       "filterVersion": "v4-strong-pl-evidence",
       "seedIndices": [
-        129,
-        301
+        173
       ],
-      "startSeed": 129,
+      "startSeed": 173,
       "seeds_requested": [
-        "pieniądze polska",
-        "afera"
+        "prosteprzepisy"
       ],
       "seeds_completed": [],
       "resultsPerSeed": 20,
@@ -27,17 +25,7 @@
       },
       "per_seed": [
         {
-          "seed": "pieniądze polska",
-          "rows_returned": 10,
-          "usable_posts": 0,
-          "demo_rows": 10,
-          "status": "demo_only",
-          "accepted_candidates": 0,
-          "new_candidates": 0,
-          "known_or_cross_seed_candidates": 0
-        },
-        {
-          "seed": "afera",
+          "seed": "prosteprzepisy",
           "rows_returned": 10,
           "usable_posts": 0,
           "demo_rows": 10,
@@ -55,7 +43,7 @@
     },
     "registry_count": 3113,
     "eligible_count": 3110,
-    "updated_at": "2026-12-23T11:29:39.001227+00:00"
+    "updated_at": "2026-12-24T11:29:33.737389+00:00"
   },
   "creators": [
     {
