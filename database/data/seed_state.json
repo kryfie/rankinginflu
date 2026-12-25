@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-24T11:29:36.348076+00:00",
+  "updated_at": "2026-12-25T11:32:37.815627+00:00",
   "bootstrap_target": 250,
   "results_per_seed": 20,
   "max_queries_per_run": 25,
@@ -7622,20 +7622,20 @@
     {
       "index": 423,
       "seed": "kluski",
-      "status": "productive",
-      "attempts": 2,
+      "status": "provider_blocked",
+      "attempts": 3,
       "successful_scans": 2,
-      "demo_only_count": 0,
+      "demo_only_count": 1,
       "provider_error_count": 0,
       "accepted_total": 26,
       "new_creators_total": 8,
-      "last_run_at": "2026-10-26T10:11:29.522446+00:00",
+      "last_run_at": "2026-12-25T11:32:37.815627+00:00",
       "last_successful_at": "2026-10-26T10:11:29.522446+00:00",
-      "next_due_at": "2026-12-25T10:11:29.522446+00:00",
-      "last_status": "productive",
-      "last_accepted": 11,
-      "last_new_creators": 1,
-      "last_new_rate": 0.0909
+      "next_due_at": "2026-12-26T11:32:37.815627+00:00",
+      "last_status": "demo_only",
+      "last_accepted": 0,
+      "last_new_creators": 0,
+      "last_new_rate": 0.0
     },
     {
       "index": 424,
