@@ -2,7 +2,7 @@
   "meta": {
     "purpose": "Queue for authoritative profile enrichment",
     "count": 4845,
-    "updated_at": "2026-12-26T10:59:23.661731+00:00",
+    "updated_at": "2026-12-26T10:59:59.564281+00:00",
     "discovery_filter_version": "v4-strong-pl-evidence",
     "related_mentions_enabled": true
   },
@@ -719,8 +719,8 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "edwardwarchocki",
@@ -2250,9 +2250,9 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "wirtualnapolskanews",
@@ -2535,9 +2535,10 @@
         "pomysłnaobiad"
       ],
       "last_discovered_at": "2026-10-12T12:00:31.933117+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:11:01.099997+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "giniginaa",
@@ -5390,9 +5391,10 @@
         "polskatiktok"
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "polska.jest.piekna2",
@@ -5415,9 +5417,10 @@
         "ciekawostki polska"
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "amjapan5",
@@ -5440,9 +5443,10 @@
         "giełda polska"
       ],
       "last_discovered_at": "2026-10-01T16:06:49.709173+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "sileslbc",
@@ -5464,9 +5468,10 @@
         "koncerty polska"
       ],
       "last_discovered_at": "2026-10-01T16:06:49.709173+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "zjadlbym.cos",
@@ -5488,9 +5493,10 @@
         "sałatka"
       ],
       "last_discovered_at": "2026-10-05T11:30:31.063084+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "icampolska",
@@ -5513,9 +5519,10 @@
         "polska tech"
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "dietetycznecudawianki",
@@ -5538,9 +5545,10 @@
         "szybkiprzepis"
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kamilzaprasza",
@@ -5565,9 +5573,10 @@
         "turcja"
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "19_kacza_10",
@@ -5591,8 +5600,8 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "camprestcom",
@@ -5614,9 +5623,10 @@
         "kamper polska"
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "mr.relax86",
@@ -5640,9 +5650,10 @@
         "emocje"
       ],
       "last_discovered_at": "2026-10-08T11:22:48.849537+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "klubnauer",
@@ -5664,9 +5675,10 @@
         "edukacja polska"
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "dudaxo",
@@ -5690,9 +5702,10 @@
         "sephorapolska"
       ],
       "last_discovered_at": "2026-10-14T09:31:48.018598+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "polishfanstv_official",
@@ -5714,9 +5727,10 @@
         "stadiony polska"
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "myshe_official",
@@ -5738,9 +5752,10 @@
         "zabawne"
       ],
       "last_discovered_at": "2026-10-02T10:38:38.762252+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "edyta.baranowska",
@@ -5766,9 +5781,10 @@
         "skincare polska"
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "sadowskitrenuje",
@@ -5792,9 +5808,10 @@
         "wkdzik"
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "2mundoos",
@@ -5816,9 +5833,10 @@
         "hotele polska"
       ],
       "last_discovered_at": "2026-10-01T16:06:49.709173+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "finansowyparasol",
@@ -5841,8 +5859,8 @@
       ],
       "last_discovered_at": "2026-10-06T11:17:30.032862+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "blyskwiedzy5",
@@ -5865,9 +5883,10 @@
         "zycie"
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "michamalinowski810",
@@ -5892,9 +5911,10 @@
         "wojna"
       ],
       "last_discovered_at": "2026-10-08T11:22:48.849537+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "nadrodzeswietokrzyskie",
@@ -5916,9 +5936,10 @@
         "góry polska"
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "food_farmer",
@@ -5940,9 +5961,10 @@
         "przedsiębiorca polska"
       ],
       "last_discovered_at": "2026-10-01T18:03:23.783059+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "rybalikeachef",
@@ -5966,9 +5988,10 @@
         "przepisy polska"
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "troche.legend.i.h",
@@ -5990,9 +6013,10 @@
         "historia polska"
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "zajaczkowska.ewa",
@@ -6021,9 +6045,9 @@
       ],
       "last_discovered_at": "2026-10-06T11:17:30.032862+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "patrycjazoltak",
@@ -6045,9 +6069,10 @@
         "skincare polska"
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "babaodpolskiego",
@@ -6069,9 +6094,10 @@
         "matura polska"
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "biesiekierska.prawo",
@@ -6093,9 +6119,10 @@
         "prawo"
       ],
       "last_discovered_at": "2026-10-11T10:50:06.830450+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "fit_patka",
@@ -6118,9 +6145,10 @@
         "śniadanie"
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "malgo_official",
@@ -6143,9 +6171,10 @@
         "włosy polska"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "piotrleepeck",
@@ -6167,9 +6196,10 @@
         "pieniądze polska"
       ],
       "last_discovered_at": "2026-10-01T18:03:23.783059+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "berzerker_scmz",
@@ -6193,9 +6223,10 @@
         "streamer polska"
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "stylizacje",
@@ -6217,9 +6248,10 @@
         "fashion polska"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "gegonius",
@@ -6241,9 +6273,10 @@
         "programowanie polska"
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "onelife_photo",
@@ -6265,9 +6298,10 @@
         "polska podróże"
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "beautyvogue.pl",
@@ -6290,9 +6324,10 @@
         "polska beauty"
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "rmasny",
@@ -6314,9 +6349,10 @@
         "pieniądze polska"
       ],
       "last_discovered_at": "2026-10-01T18:03:23.783059+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "ktodzisrzadzi",
@@ -6338,9 +6374,10 @@
         "polityka"
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "fenoxpl",
@@ -6364,9 +6401,10 @@
         "ciekawostki polska"
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "igorlubkowski",
@@ -6388,9 +6426,10 @@
         "język angielski polska"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kanal.gefmo",
@@ -6415,9 +6454,10 @@
         "lewica"
       ],
       "last_discovered_at": "2026-10-16T09:02:27.125524+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "jakwfinanse",
@@ -6441,9 +6481,10 @@
         "polska finanse"
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "original_ryszardmazur",
@@ -6465,9 +6506,10 @@
         "stand up polska"
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "mariusz_misarko",
@@ -6492,9 +6534,10 @@
         "nowosc"
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "polka_i_turek",
@@ -6516,9 +6559,10 @@
         "ciąża"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "milosc.official",
@@ -6542,9 +6586,10 @@
         "wywiad"
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "ruslana_paluba",
@@ -6566,9 +6611,10 @@
         "makijaż polska"
       ],
       "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "zolwieksiazkowe",
@@ -6590,9 +6636,10 @@
         "vlog polska"
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "sylwiaskincarevibes",
@@ -6614,9 +6661,10 @@
         "koreanskapielęgnacja"
       ],
       "last_discovered_at": "2026-10-15T09:09:37.684467+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "majapadzik",
@@ -6641,9 +6689,9 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "polishwithmimi",
@@ -6664,9 +6712,10 @@
         "język angielski polska"
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "french.byjulia",
@@ -6688,9 +6737,10 @@
         "paznokcie"
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "yaotzin_",
@@ -6712,9 +6762,10 @@
         "esport polska"
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "bites_family",
@@ -6737,9 +6788,10 @@
         "słodycze"
       ],
       "last_discovered_at": "2026-12-01T22:40:29.919360+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "franekjones",
@@ -6763,9 +6815,10 @@
         "kuchnia polska tiktok"
       ],
       "last_discovered_at": "2026-10-05T11:30:31.063084+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "saykamstar",
@@ -6789,9 +6842,10 @@
         "roblox polska"
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "darianowakdabrowska",
@@ -6816,9 +6870,10 @@
         "szczęście"
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kamilkuri",
@@ -6841,9 +6896,10 @@
         "zabawa"
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "lukaszwolosowicz",
@@ -6866,9 +6922,9 @@
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "natalia_wojciechowska_",
@@ -6891,9 +6947,10 @@
         "dj polska"
       ],
       "last_discovered_at": "2026-10-01T16:06:49.709173+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "okazje.dnia",
@@ -6916,9 +6973,10 @@
         "tanio"
       ],
       "last_discovered_at": "2026-10-16T09:02:27.125524+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "mako_ceo_",
@@ -6940,9 +6998,10 @@
         "biznes polska"
       ],
       "last_discovered_at": "2026-10-01T18:03:23.783059+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "blondemly",
@@ -6969,9 +7028,10 @@
         "retro"
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "ak_wisniewska",
@@ -6993,9 +7053,10 @@
         "ciąża"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "luxcreator1",
@@ -7021,9 +7082,10 @@
         "śmieszne polska"
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "bartoszdreamwalkerwolf",
@@ -7046,9 +7108,10 @@
         "sztuczna inteligencja polska"
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kontrowersyjnymarek",
@@ -7074,9 +7137,10 @@
         "związek"
       ],
       "last_discovered_at": "2026-10-19T09:55:12.688632+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "znanyfryzjer",
@@ -7099,9 +7163,10 @@
         "fryzury polska"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "orange_polska",
@@ -7124,9 +7189,10 @@
         "telefony polska"
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "hollyrudzka",
@@ -7153,9 +7219,10 @@
         "technologia polska"
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "tvp3szczecin",
@@ -7180,9 +7247,10 @@
         "wypadek"
       ],
       "last_discovered_at": "2026-10-18T08:51:46.679046+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "restpoland",
@@ -7205,9 +7273,10 @@
         "hotele polska"
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "oliwkabrodowskamakeup",
@@ -7229,9 +7298,10 @@
         "polecajkikosmetyczne"
       ],
       "last_discovered_at": "2026-10-13T11:49:34.721144+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "nikodem_sliwinski",
@@ -7254,9 +7324,10 @@
         "polski"
       ],
       "last_discovered_at": "2026-10-02T10:38:38.762252+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "pastuchmordziaty",
@@ -7278,9 +7349,10 @@
         "polecam"
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "wiktoriis",
@@ -7305,9 +7377,10 @@
         "lidlpolska"
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kapitanburgerpolice",
@@ -7330,9 +7403,10 @@
         "street food polska"
       ],
       "last_discovered_at": "2026-10-03T09:52:50.307511+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "greg85gregg",
@@ -7357,9 +7431,10 @@
         "vinted polska"
       ],
       "last_discovered_at": "2026-10-18T08:51:46.679046+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "tvp3.poznan",
@@ -7382,9 +7457,10 @@
         "sztuczna inteligencja polska"
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "szybkonatalerzu",
@@ -7406,9 +7482,10 @@
         "pomysłnaobiad"
       ],
       "last_discovered_at": "2026-10-12T12:00:31.933117+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "maciej.piotrowski.tv",
@@ -7430,9 +7507,10 @@
         "przemoc"
       ],
       "last_discovered_at": "2026-10-19T09:55:12.688632+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "roznieckamarta",
@@ -7457,9 +7535,10 @@
         "słodycze"
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "decathlonpolska",
@@ -7482,9 +7561,10 @@
         "aplikacje polska"
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kosztobojca_kamil",
@@ -7506,9 +7586,10 @@
         "współpracapłatna"
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "bezprzepraszam",
@@ -7534,9 +7615,10 @@
         "wojna"
       ],
       "last_discovered_at": "2026-10-10T10:37:28.620033+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "brylantynka_ranter",
@@ -7558,9 +7640,10 @@
         "wiara"
       ],
       "last_discovered_at": "2026-10-18T08:51:46.679046+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "pl2050",
@@ -7583,9 +7666,10 @@
         "sejm"
       ],
       "last_discovered_at": "2026-10-10T10:37:28.620033+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "babasierzuca",
@@ -7608,9 +7692,10 @@
         "nowość"
       ],
       "last_discovered_at": "2026-10-05T11:30:31.063084+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "tinapomagadzieciom",
@@ -7632,9 +7717,10 @@
         "desery polska"
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kris_chmurka.ai",
@@ -7660,9 +7746,10 @@
         "historia polska"
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "omecz.bedzie",
@@ -7684,9 +7771,10 @@
         "mecz"
       ],
       "last_discovered_at": "2026-10-10T10:37:28.620033+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "vivo_polska",
@@ -7709,9 +7797,10 @@
         "smartfony polska"
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "archiwum.tajemnic",
@@ -7742,9 +7831,10 @@
         "wakacje polska"
       ],
       "last_discovered_at": "2026-10-27T09:49:33.000652+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "zofsz",
@@ -7770,9 +7860,10 @@
         "sephorapolska"
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "oludzibudzi",
@@ -7797,9 +7888,10 @@
         "tegodnia"
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "powarszawsku",
@@ -7822,9 +7914,10 @@
         "ciekawostki polska"
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "qyaklav",
@@ -7846,9 +7939,10 @@
         "roblox polska"
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kasia_22ttv",
@@ -7872,9 +7966,10 @@
         "streamer polska"
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "warsawkhims",
@@ -7898,9 +7993,10 @@
         "rozrywka polska"
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "2cytramon2",
@@ -7926,9 +8022,10 @@
         "tiktokpolska"
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "poznaj.niezwykle",
@@ -7952,9 +8049,10 @@
         "fakty"
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "dubajwbutelce",
@@ -7976,9 +8074,10 @@
         "perfumydamskie"
       ],
       "last_discovered_at": "2026-10-11T10:50:06.830450+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "katythegoddess",
@@ -8000,9 +8099,10 @@
         "sport polska"
       ],
       "last_discovered_at": "2026-10-01T15:54:53.206711+00:00",
-      "status": "enriched",
-      "last_profile_scan_at": "2026-12-19T10:34:42.545793+00:00",
-      "enrichment_source": "simple.actor/tiktok-profile-posts"
+      "status": "enrichment_error",
+      "last_profile_scan_at": "2026-12-26T10:59:59.564281+00:00",
+      "enrichment_source": "simple.actor/tiktok-profile-posts",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "dailylaugh26",
@@ -9002,9 +9102,9 @@
       ],
       "last_discovered_at": "2026-10-15T09:09:37.684467+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "theamerykanka",
@@ -9690,9 +9790,9 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "variaty99",
@@ -10241,8 +10341,8 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "techkominfo_pl",
@@ -10441,8 +10541,8 @@
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "r.s.roo",
@@ -10467,9 +10567,9 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "tuzawszejestproblem",
@@ -11104,9 +11204,9 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kierunek_poznan",
@@ -11255,9 +11355,9 @@
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "betysia",
@@ -11602,9 +11702,9 @@
       ],
       "last_discovered_at": "2026-10-09T11:20:25.769186+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "miloszicelodowski",
@@ -12052,9 +12152,9 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "jolarska",
@@ -12919,9 +13019,9 @@
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "filipbrymora_standup",
@@ -13095,9 +13195,9 @@
       ],
       "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "pawel.przystawa",
@@ -14527,8 +14627,8 @@
       ],
       "last_discovered_at": "2026-10-18T08:51:46.679046+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "menlogick",
@@ -14551,9 +14651,9 @@
       ],
       "last_discovered_at": "2026-10-06T11:17:30.032862+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "smacznieisprytnie",
@@ -15293,9 +15393,9 @@
       ],
       "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "andrzej_popiel",
@@ -15420,9 +15520,9 @@
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "nataliasisik",
@@ -16385,8 +16485,8 @@
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "piotrsierpinskihair",
@@ -16920,9 +17020,9 @@
       ],
       "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kacperbisanz",
@@ -18531,9 +18631,9 @@
       ],
       "last_discovered_at": "2026-10-16T09:02:27.125524+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "m.onikaczaja",
@@ -19565,9 +19665,9 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "proste.jedzenie",
@@ -19660,9 +19760,9 @@
       ],
       "last_discovered_at": "2026-10-09T11:20:25.769186+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "3qq_poland",
@@ -21447,9 +21547,9 @@
       ],
       "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "onemarsmedia",
@@ -21871,9 +21971,9 @@
       ],
       "last_discovered_at": "2026-10-01T14:23:52.261170+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "dolina_mszanki",
@@ -29416,9 +29516,9 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "pracownia.piorofeniksa",
@@ -29601,8 +29701,8 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "pandawojtekyt",
@@ -30968,9 +31068,9 @@
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "tygodnikwprost",
@@ -31801,9 +31901,9 @@
       ],
       "last_discovered_at": "2026-10-24T08:53:11.033144+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "szymon.wojdyla",
@@ -33354,8 +33454,8 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "exobari",
@@ -34285,9 +34385,9 @@
       ],
       "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "francuska_na_obcasach",
@@ -34401,9 +34501,9 @@
       ],
       "last_discovered_at": "2026-10-09T11:20:25.769186+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "patrycja.skin",
@@ -34952,9 +35052,9 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
       "enrichment_source": "simple.actor/tiktok-profile-posts",
-      "enrichment_error": "No public profile/post rows returned."
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "tomaszsommer",
@@ -36480,8 +36580,8 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "tvp3_katowice",
@@ -42562,8 +42662,8 @@
       ],
       "last_discovered_at": "2026-10-12T12:00:31.933117+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "depresja.z.mioci",
@@ -45856,8 +45956,8 @@
       ],
       "last_discovered_at": "2026-10-11T10:50:06.830450+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "umyslusekret",
@@ -46347,8 +46447,8 @@
       ],
       "last_discovered_at": "2026-12-01T22:40:29.919360+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "paulinakupczyk6",
@@ -48841,8 +48941,8 @@
       ],
       "last_discovered_at": "2026-10-02T10:38:38.762252+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "zaczi_tt",
@@ -50113,8 +50213,8 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "konecka.travel",
@@ -50663,8 +50763,8 @@
       ],
       "last_discovered_at": "2026-10-22T09:25:13.040014+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "krystiannowak.us",
@@ -51280,8 +51380,8 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "expatpolska",
@@ -56774,8 +56874,8 @@
       ],
       "last_discovered_at": "2026-10-31T10:24:15.856719+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "pvvtkvv_",
@@ -57274,8 +57374,8 @@
       ],
       "last_discovered_at": "2026-10-01T10:41:14.725838+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "arek_explozja_",
@@ -57360,8 +57460,8 @@
       ],
       "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "latinobebecitka.fanpage",
@@ -63306,8 +63406,8 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "topewoman51",
@@ -63326,8 +63426,8 @@
       ],
       "last_discovered_at": "2026-10-12T12:00:31.933117+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "oskar_mazurek1993",
@@ -67288,8 +67388,8 @@
       ],
       "last_discovered_at": "2026-10-11T10:50:06.830450+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-25T11:43:07.199892+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "djkinoloffcial",
@@ -68301,7 +68401,8 @@
       ],
       "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00"
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "nieperfekcyjni.pl",
@@ -68628,7 +68729,8 @@
       ],
       "last_discovered_at": "2026-10-19T09:55:12.688632+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00"
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "emiliamarchewka",
@@ -68792,7 +68894,8 @@
       ],
       "last_discovered_at": "2026-10-04T10:35:32.866256+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00"
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "laurasadowskaa",
@@ -68871,7 +68974,8 @@
       ],
       "last_discovered_at": "2026-10-04T10:35:32.866256+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00"
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "punktzwrotny777",
@@ -69272,7 +69376,8 @@
       ],
       "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00"
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "gazelka_92",
@@ -70366,7 +70471,8 @@
       ],
       "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
       "status": "enrichment_error",
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00"
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "barefootbrit",
@@ -71304,8 +71410,8 @@
         "siodmywswiecie.pl",
         "warto_zobaczycc"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "sinsay",
@@ -71390,8 +71496,8 @@
       "related_source_creators": [
         "martinskolsky"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "amd",
@@ -71621,8 +71727,8 @@
       "related_source_creators": [
         "mooomeczeeek"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "maybelline_pl",
@@ -72893,8 +72999,8 @@
         "em.nalepa",
         "patrycja.skin"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "youpilatesclub",
@@ -73633,8 +73739,8 @@
       "related_source_creators": [
         "anex_rezi0"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "mattbukovski",
@@ -73675,8 +73781,8 @@
       "related_source_creators": [
         "anex_rezi0"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "swedishhousemafia",
@@ -74116,8 +74222,8 @@
       "related_source_creators": [
         "kaszub9710"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "piotrborecki69",
@@ -74221,8 +74327,8 @@
       "related_source_creators": [
         "stanislav_lastochkin"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "trenerbarbara",
@@ -74242,8 +74348,8 @@
       "related_source_creators": [
         "katarajsiemanko"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "dometic",
@@ -75372,8 +75478,8 @@
       "related_source_creators": [
         "edytabe_"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "toriibs",
@@ -76030,8 +76136,8 @@
       "related_source_creators": [
         "innaenigma4"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "yz.bicky9",
@@ -76387,8 +76493,8 @@
       "related_source_creators": [
         "akademiastudio7"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "bartekdesanta7",
@@ -77012,8 +77118,8 @@
       "related_source_creators": [
         "bieszczadzkaheca"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "misterpolska",
@@ -77159,8 +77265,8 @@
       "related_source_creators": [
         "krakowiakiwlondynie"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "aniusia3127",
@@ -78504,8 +78610,8 @@
       "related_source_creators": [
         "nieznajomy015"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "ewamala6",
@@ -78735,8 +78841,8 @@
       "related_source_creators": [
         "nieznajomy015"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "norwid_kielce33",
@@ -79352,8 +79458,8 @@
       "related_source_creators": [
         "nieznajomy015"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "allaura.eu",
@@ -79610,8 +79716,8 @@
       "related_source_creators": [
         "yaneck_kiufiu"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "gierszol33",
@@ -80038,8 +80144,8 @@
       "related_source_creators": [
         "modernlady4"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "cleo",
@@ -80102,8 +80208,8 @@
       "related_source_creators": [
         "trueboyzz"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "kacpiandkari",
@@ -80855,8 +80961,8 @@
       "related_source_creators": [
         "jzulxsa.2"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "stanislaw.wryk",
@@ -81303,8 +81409,8 @@
       "related_source_creators": [
         "lei_li_tik_toker_"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "urbandecayuk",
@@ -81493,8 +81599,8 @@
       "related_source_creators": [
         "polskicaravaning"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "ponadwymiar",
@@ -82006,8 +82112,8 @@
       "related_source_creators": [
         "zespolnewtime"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "arkt05",
@@ -82027,8 +82133,8 @@
       "related_source_creators": [
         "zespolnewtime"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "adi199851",
@@ -82069,8 +82175,8 @@
       "related_source_creators": [
         "zespolnewtime"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "freakfajt",
@@ -82155,8 +82261,8 @@
         "elifstachera",
         "soeye_style"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "sarahnew",
@@ -82416,8 +82522,8 @@
       "related_source_creators": [
         "glazurnik85"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "rashid_azzaiev",
@@ -82479,8 +82585,8 @@
       "related_source_creators": [
         "glazurnik85"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "boxdel",
@@ -82523,8 +82629,8 @@
         "karloseeq",
         "thereslivbabyyy"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "tanieczgwiazdamipolsat",
@@ -82914,8 +83020,8 @@
       "related_source_creators": [
         "glazurnik85"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "stiflerhub",
@@ -83177,8 +83283,8 @@
         "olapersak",
         "weronika.jagus"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "niche_archive",
@@ -83367,8 +83473,8 @@
       "related_source_creators": [
         "lucas_xcx_"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "latwogang",
@@ -83907,8 +84013,8 @@
         "katarzyna.pieczynska",
         "werojuszczak"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "monikaandrykowska7",
@@ -85313,8 +85419,8 @@
       "related_source_creators": [
         "mistrzkulkopczyns"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "lanolips",
@@ -85376,8 +85482,8 @@
       "related_source_creators": [
         "grzegorzdudaofficial"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "windboss.de",
@@ -85698,8 +85804,8 @@
       "related_source_creators": [
         "b_la_c_k8"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "razembezslow",
@@ -85912,8 +86018,8 @@
         "czerwinski_szymon",
         "lisia_rodzinka"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "momcozyofficial",
@@ -86060,8 +86166,8 @@
       "related_source_creators": [
         "bukietowe_lovee"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "s4bina_0",
@@ -86186,8 +86292,8 @@
       "related_source_creators": [
         "leszek.czartoszewski"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "chanel.beauty",
@@ -86422,8 +86528,8 @@
       "related_source_creators": [
         "badz.seba"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "malgorzatawalewska",
@@ -87429,8 +87535,8 @@
       "related_source_creators": [
         "lucas_xcx_"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "hinol_pw",
@@ -87813,8 +87919,8 @@
       "related_source_creators": [
         "b_la_c_k8"
       ],
-      "last_profile_scan_at": "2026-12-24T11:37:19.253620+00:00",
-      "enrichment_error": "No public profile/post rows returned."
+      "last_profile_scan_at": "2026-12-26T10:59:27.949461+00:00",
+      "enrichment_error": "ApifyEnrichmentError: Could not start profile Actor: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
     },
     {
       "username": "felonvx35",
