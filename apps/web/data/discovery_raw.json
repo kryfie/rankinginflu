@@ -1,16 +1,14 @@
 {
   "meta": {
-    "run_at": "2026-12-28T13:09:12.378969+00:00",
+    "run_at": "2026-12-29T12:34:45.995067+00:00",
     "actor": "apidojo~tiktok-scraper-api",
     "filterVersion": "v4-strong-pl-evidence",
     "seedIndices": [
-      454,
       462,
       507
     ],
-    "startSeed": 454,
+    "startSeed": 462,
     "seeds_requested": [
-      "czekolada",
       "polecajkikosmetyczne",
       "sklep"
     ],
@@ -29,7 +27,7 @@
     "per_seed": [],
     "errors": [
       {
-        "seed": "czekolada",
+        "seed": "polecajkikosmetyczne",
         "error": "Apify request failed: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
       }
     ],
