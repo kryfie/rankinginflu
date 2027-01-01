@@ -1,10 +1,13 @@
 {
   "meta": {
     "latest_run": {
-      "run_at": "2026-12-31T12:20:56.685905+00:00",
+      "run_at": "2027-01-01T12:50:52.187733+00:00",
       "actor": "apidojo~tiktok-scraper-api",
       "filterVersion": "v4-strong-pl-evidence",
       "seedIndices": [
+        450,
+        483,
+        540,
         454,
         507,
         462,
@@ -26,13 +29,13 @@
         186,
         190,
         194,
-        195,
-        198,
-        199,
-        201
+        195
       ],
-      "startSeed": 454,
+      "startSeed": 450,
       "seeds_requested": [
+        "słodycze",
+        "sephorapolska",
+        "córka",
         "czekolada",
         "sklep",
         "polecajkikosmetyczne",
@@ -54,12 +57,15 @@
         "historia",
         "wiadomości",
         "ukraina",
-        "dzieci",
-        "pizza",
-        "dieta",
-        "food"
+        "dzieci"
       ],
-      "seeds_completed": [],
+      "seeds_completed": [
+        "słodycze",
+        "sephorapolska",
+        "córka",
+        "czekolada",
+        "sklep"
+      ],
       "resultsPerSeed": 20,
       "location": "PL",
       "dateRange": "LAST_THREE_MONTHS",
@@ -68,24 +74,274 @@
       "minStrongPLSignals": 1,
       "minPLConfidence": 50.0,
       "stats": {
-        "unique_creators": 0,
-        "accepted_candidates_latest_run": 0
+        "posts_in": 50,
+        "unique_creators": 47,
+        "below_min_followers": 12,
+        "below_min_pl_confidence": 1,
+        "below_min_strong_pl_signals": 1,
+        "accepted_candidates_latest_run": 33
       },
-      "per_seed": [],
-      "errors": [
+      "per_seed": [
+        {
+          "seed": "słodycze",
+          "rows_returned": 10,
+          "usable_posts": 10,
+          "demo_rows": 0,
+          "status": "productive",
+          "accepted_candidates": 9,
+          "new_candidates": 3,
+          "known_or_cross_seed_candidates": 6
+        },
+        {
+          "seed": "sephorapolska",
+          "rows_returned": 10,
+          "usable_posts": 10,
+          "demo_rows": 0,
+          "status": "productive",
+          "accepted_candidates": 4,
+          "new_candidates": 2,
+          "known_or_cross_seed_candidates": 2
+        },
+        {
+          "seed": "córka",
+          "rows_returned": 10,
+          "usable_posts": 10,
+          "demo_rows": 0,
+          "status": "productive",
+          "accepted_candidates": 6,
+          "new_candidates": 3,
+          "known_or_cross_seed_candidates": 3
+        },
         {
           "seed": "czekolada",
-          "error": "Apify request failed: HTTP 403\n{\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}"
+          "rows_returned": 10,
+          "usable_posts": 10,
+          "demo_rows": 0,
+          "status": "productive",
+          "accepted_candidates": 7,
+          "new_candidates": 4,
+          "known_or_cross_seed_candidates": 3
+        },
+        {
+          "seed": "sklep",
+          "rows_returned": 10,
+          "usable_posts": 10,
+          "demo_rows": 0,
+          "status": "productive",
+          "accepted_candidates": 7,
+          "new_candidates": 3,
+          "known_or_cross_seed_candidates": 4
+        },
+        {
+          "seed": "polecajkikosmetyczne",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "policja",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "parenting polska",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "ai polska",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "trading polska",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "skincare",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "vlog",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "jesien",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "komedia",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "haul",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "pov",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "ootd",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "sephora",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "grwm",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "haircare",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "dailyvlog",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "historia",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "wiadomości",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "ukraina",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
+        },
+        {
+          "seed": "dzieci",
+          "rows_returned": 10,
+          "usable_posts": 0,
+          "demo_rows": 10,
+          "status": "demo_only",
+          "accepted_candidates": 0,
+          "new_candidates": 0,
+          "known_or_cross_seed_candidates": 0
         }
       ],
+      "errors": [],
       "migration": {
         "legacy_rows_revalidated": 0,
         "legacy_rows_quarantined": 0
       }
     },
-    "registry_count": 3113,
-    "eligible_count": 3110,
-    "updated_at": "2026-12-31T12:20:56.685905+00:00"
+    "registry_count": 3128,
+    "eligible_count": 3125,
+    "updated_at": "2027-01-01T12:50:52.187733+00:00"
   },
   "creators": [
     {
@@ -2795,6 +3051,45 @@
       "followers_max_seen": 242469
     },
     {
+      "tiktok_id": "6975774240654525445",
+      "username": "maciejgymlajfer",
+      "display_name": "Gymlajfer",
+      "profile_url": "https://www.tiktok.com/@maciejgymlajfer",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/ee0f7442d3e8aafef14fe3adf129feec~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_7eba1ed9&x-expires=1798891200&x-signature=BajSyHkgeTKmnF57Ifxr26pl41M%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 236135,
+      "provider_verified": false,
+      "found_by": [
+        "czekolada",
+        "trening",
+        "wkdzik"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 587913,
+      "max_likes_seen": 70687,
+      "latest_post_at": "2026-12-28T11:47:43.000Z",
+      "polish_signal_count": 3,
+      "polish_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 3,
+      "polish_strong_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 100.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-03T09:52:50.307511+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 3,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 3,
+      "followers_max_seen": 236135
+    },
+    {
       "tiktok_id": "149062616118632451",
       "username": "dominikauznanskaa",
       "display_name": "Dominika Uznańska",
@@ -2994,6 +3289,50 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 2,
       "followers_max_seen": 217763
+    },
+    {
+      "tiktok_id": "7090518248676246533",
+      "username": "sephorapolska",
+      "display_name": "Sephora Polska",
+      "profile_url": "https://www.tiktok.com/@sephorapolska",
+      "avatar_url": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/45a858cdf743021cff75f54adcb41eaf~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=v3_8c599d6a&x-expires=1798891200&x-signature=CZyHxkhJsWsY9TU7n042BWYV450%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my2&sc=avatar&s=SEARCH",
+      "followers": 215300,
+      "provider_verified": true,
+      "found_by": [
+        "kosmetyki polska",
+        "makijaż polska",
+        "sephorapolska"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 3907,
+      "max_likes_seen": 443,
+      "latest_post_at": "2026-12-23T12:31:21.000Z",
+      "polish_signal_count": 5,
+      "polish_signals": [
+        "channel_marker_pl",
+        "hashtag_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "channel_marker_pl",
+        "hashtag_pl",
+        "title_marker_pl"
+      ],
+      "pl_confidence": 100.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-01T11:58:05.512106+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 2,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 3,
+      "followers_max_seen": 215300
     },
     {
       "tiktok_id": "6739570932228768774",
@@ -3206,49 +3545,6 @@
       "followers_max_seen": 205130
     },
     {
-      "tiktok_id": "7090518248676246533",
-      "username": "sephorapolska",
-      "display_name": "Sephora Polska",
-      "profile_url": "https://www.tiktok.com/@sephorapolska",
-      "avatar_url": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-avt-0068-giso/8aea21967e34692a180ccec385d39655~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=915afe23&x-expires=1790942400&x-signature=Ns%2B6wMUcYrQbbin6ROGo%2Bpp6MiE%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my2&s=SEARCH&sc=avatar",
-      "followers": 203683,
-      "provider_verified": true,
-      "found_by": [
-        "kosmetyki polska",
-        "makijaż polska"
-      ],
-      "posts_seen": 2,
-      "max_views_seen": 3726,
-      "max_likes_seen": 443,
-      "latest_post_at": "2026-09-30T06:20:00.000Z",
-      "polish_signal_count": 5,
-      "polish_signals": [
-        "channel_marker_pl",
-        "hashtag_pl",
-        "polish_text",
-        "subtitle_pl",
-        "title_marker_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [
-        "channel_marker_pl",
-        "hashtag_pl",
-        "title_marker_pl"
-      ],
-      "pl_confidence": 100.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-01T11:58:05.512106+00:00",
-      "last_discovered_at": "2026-10-01T11:58:05.512106+00:00",
-      "discovery_runs_seen": 1,
-      "posts_seen_latest_run": 2,
-      "posts_seen_total": 2,
-      "followers_max_seen": 203683
-    },
-    {
       "tiktok_id": "7059736438158771205",
       "username": "kaziu_rapglass",
       "display_name": "KAZIU_RAPGLASS ✅✅",
@@ -3446,6 +3742,46 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 5,
       "followers_max_seen": 191841
+    },
+    {
+      "tiktok_id": "7231463962495403034",
+      "username": "candypop.pl",
+      "display_name": "Candy POP Polska 🇵🇱🍭",
+      "profile_url": "https://www.tiktok.com/@candypop.pl",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/994cb7dd534006c7fe7237337ae20887~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_cc87028c&x-expires=1798891200&x-signature=hILbgz%2B8CIrF60aYF09R52%2FMM94%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 184002,
+      "provider_verified": false,
+      "found_by": [
+        "słodycze"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 64893,
+      "max_likes_seen": 140,
+      "latest_post_at": "2026-12-22T11:23:41.000Z",
+      "polish_signal_count": 4,
+      "polish_signals": [
+        "channel_marker_pl",
+        "flag_pl",
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 3,
+      "polish_strong_signals": [
+        "flag_pl",
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "channel_marker_pl"
+      ],
+      "pl_confidence": 100.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 184002
     },
     {
       "tiktok_id": "6807576342328427525",
@@ -10401,6 +10737,47 @@
       "followers_max_seen": 46730
     },
     {
+      "tiktok_id": "6732895800861541381",
+      "username": "aleksjaah",
+      "display_name": "aleksjaah",
+      "profile_url": "https://www.tiktok.com/@aleksjaah",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/edd62d5b205f8e8f91163b70c023c0fb~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_8c364ea2&x-expires=1798891200&x-signature=pzlyLovOwCikrD%2Fi8XaOBQd6qgM%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&s=SEARCH&sc=avatar",
+      "followers": 46657,
+      "provider_verified": false,
+      "found_by": [
+        "podróż",
+        "słodycze"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 484436,
+      "max_likes_seen": 25042,
+      "latest_post_at": "2026-12-27T00:22:23.000Z",
+      "polish_signal_count": 4,
+      "polish_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 3,
+      "polish_strong_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "title_marker_pl"
+      ],
+      "pl_confidence": 100.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-23T09:21:43.369739+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 2,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 2,
+      "followers_max_seen": 46657
+    },
+    {
       "tiktok_id": "6974240580009690118",
       "username": "polka_i_turek",
       "display_name": "polka_i_turek🇵🇱🇹🇷 (Ania)",
@@ -11193,6 +11570,43 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 43348
+    },
+    {
+      "tiktok_id": "7086839521212613638",
+      "username": "beataniebeata_",
+      "display_name": "👑👑Księżna Beata👑👑",
+      "profile_url": "https://www.tiktok.com/@beataniebeata_",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/765daa3e039adff4967e7fdb167fb328~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_b7946137&x-expires=1798891200&x-signature=xZocehLbsP%2FVSYOoFZcIDgimOnc%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 43273,
+      "provider_verified": false,
+      "found_by": [
+        "czekolada"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 30440,
+      "max_likes_seen": 924,
+      "latest_post_at": "2026-12-22T18:07:34.000Z",
+      "polish_signal_count": 3,
+      "polish_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 3,
+      "polish_strong_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 100.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 43273
     },
     {
       "tiktok_id": "7677653524570473494",
@@ -13621,6 +14035,46 @@
       "followers_max_seen": 30304
     },
     {
+      "tiktok_id": "6781531677887529989",
+      "username": "joannavi.com",
+      "display_name": "Joannavi | moda | vlog | food",
+      "profile_url": "https://www.tiktok.com/@joannavi.com",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7333160073578938375~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_c7203287&x-expires=1798891200&x-signature=E12k3CN%2FMfqjm5J6td8c9B8gacI%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 30035,
+      "provider_verified": false,
+      "found_by": [
+        "czekolada"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 180605,
+      "max_likes_seen": 4882,
+      "latest_post_at": "2026-12-26T15:58:40.000Z",
+      "polish_signal_count": 4,
+      "polish_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 3,
+      "polish_strong_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "title_marker_pl"
+      ],
+      "pl_confidence": 100.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 30035
+    },
+    {
       "tiktok_id": "7393335369523610657",
       "username": "tvp3.lodz",
       "display_name": "TVP3 Łódź",
@@ -15760,6 +16214,48 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 23590
+    },
+    {
+      "tiktok_id": "7044920320495797253",
+      "username": "olasadow",
+      "display_name": "🧑‍🎨 @olasadownik",
+      "profile_url": "https://www.tiktok.com/@olasadow",
+      "avatar_url": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/718cd4d56f97e55db477276891c785ae~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_7d542deb&x-expires=1798891200&x-signature=INY7wxOTGvdzAShJnW7V9jgCXMo%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 23553,
+      "provider_verified": false,
+      "found_by": [
+        "sniadanie",
+        "słodycze",
+        "vlog polska"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 18443,
+      "max_likes_seen": 857,
+      "latest_post_at": "2026-12-30T16:26:47.000Z",
+      "polish_signal_count": 4,
+      "polish_signals": [
+        "hashtag_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "hashtag_pl",
+        "title_marker_pl"
+      ],
+      "pl_confidence": 100.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-07T11:05:28.425729+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 3,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 3,
+      "followers_max_seen": 23553
     },
     {
       "tiktok_id": "126536588058181632",
@@ -20197,6 +20693,49 @@
       "followers_max_seen": 15876
     },
     {
+      "tiktok_id": "7018824380265006086",
+      "username": "frantenwloch",
+      "display_name": "Francesco",
+      "profile_url": "https://www.tiktok.com/@frantenwloch",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/2f129d4e5b0a4b047c9baceeb193bda3~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_e0ad879b&x-expires=1798891200&x-signature=Or9O9tuBCH0TxbtU3LvG7DZbYyk%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 15865,
+      "provider_verified": false,
+      "found_by": [
+        "lidlpolska",
+        "słodycze"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 1173376,
+      "max_likes_seen": 5495,
+      "latest_post_at": "2026-12-28T08:27:16.000Z",
+      "polish_signal_count": 5,
+      "polish_signals": [
+        "hashtag_pl",
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 3,
+      "polish_strong_signals": [
+        "poi_pl",
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "hashtag_pl",
+        "title_marker_pl"
+      ],
+      "pl_confidence": 100.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-15T09:09:37.684467+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 2,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 2,
+      "followers_max_seen": 15865
+    },
+    {
       "tiktok_id": "7558549779844826134",
       "username": "ciekawe_fakty_polska",
       "display_name": "ciekawe_fakty_polska",
@@ -20738,48 +21277,6 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 14796
-    },
-    {
-      "tiktok_id": "7018824380265006086",
-      "username": "frantenwloch",
-      "display_name": "Francesco",
-      "profile_url": "https://www.tiktok.com/@frantenwloch",
-      "avatar_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/2f129d4e5b0a4b047c9baceeb193bda3~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=9608&refresh_token=b4d0b462&x-expires=1792141200&x-signature=yfRK9ExojueNmGWW1MOWD8jkCcM%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=no1a&sc=avatar&s=SEARCH",
-      "followers": 14718,
-      "provider_verified": true,
-      "found_by": [
-        "lidlpolska"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 1173376,
-      "max_likes_seen": 2086,
-      "latest_post_at": "2026-10-06T08:48:13.000Z",
-      "polish_signal_count": 5,
-      "polish_signals": [
-        "hashtag_pl",
-        "poi_pl",
-        "polish_text",
-        "subtitle_pl",
-        "title_marker_pl"
-      ],
-      "polish_strong_signal_count": 3,
-      "polish_strong_signals": [
-        "poi_pl",
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [
-        "hashtag_pl",
-        "title_marker_pl"
-      ],
-      "pl_confidence": 100.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-15T09:09:37.684467+00:00",
-      "last_discovered_at": "2026-10-15T09:09:37.684467+00:00",
-      "discovery_runs_seen": 1,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 1,
-      "followers_max_seen": 14718
     },
     {
       "tiktok_id": "6680028979438650373",
@@ -21745,47 +22242,6 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 3,
       "followers_max_seen": 13418
-    },
-    {
-      "tiktok_id": "7044920320495797253",
-      "username": "olasadow",
-      "display_name": "ilu 🧑‍🎨 IG @olasadownik",
-      "profile_url": "https://www.tiktok.com/@olasadow",
-      "avatar_url": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/718cd4d56f97e55db477276891c785ae~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=4dd4a262&x-expires=1792659600&x-signature=kloTICV6wn9KOV02r2PVMp96xjc%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my&sc=avatar&s=SEARCH",
-      "followers": 13386,
-      "provider_verified": true,
-      "found_by": [
-        "sniadanie",
-        "vlog polska"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 8371,
-      "max_likes_seen": 656,
-      "latest_post_at": "2026-10-20T11:58:59.000Z",
-      "polish_signal_count": 4,
-      "polish_signals": [
-        "hashtag_pl",
-        "polish_text",
-        "subtitle_pl",
-        "title_marker_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [
-        "hashtag_pl",
-        "title_marker_pl"
-      ],
-      "pl_confidence": 100.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-07T11:05:28.425729+00:00",
-      "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
-      "discovery_runs_seen": 2,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 2,
-      "followers_max_seen": 13386
     },
     {
       "tiktok_id": "6939102012751971333",
@@ -25788,6 +26244,44 @@
       "followers_max_seen": 391506
     },
     {
+      "tiktok_id": "6689375575284564998",
+      "username": "aleksandrasosfa",
+      "display_name": "aleksandrasosfa 👛🦢🎀",
+      "profile_url": "https://www.tiktok.com/@aleksandrasosfa",
+      "avatar_url": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/96c3a65ea0a3fe378c516984df719067~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=v3_60935a06&x-expires=1798891200&x-signature=B65MPinnxLVKmuox8vlhKmFmYaY%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my2&s=SEARCH&sc=avatar",
+      "followers": 383918,
+      "provider_verified": true,
+      "found_by": [
+        "sephorapolska"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 50752,
+      "max_likes_seen": 3064,
+      "latest_post_at": "2026-12-19T11:39:51.000Z",
+      "polish_signal_count": 3,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "title_marker_pl"
+      ],
+      "pl_confidence": 97.5,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 383918
+    },
+    {
       "tiktok_id": "6573993364190134277",
       "username": "kamilalapa",
       "display_name": "Kamila",
@@ -27330,6 +27824,47 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 4,
       "followers_max_seen": 112613
+    },
+    {
+      "tiktok_id": "6892227655446643718",
+      "username": "aniaaiken",
+      "display_name": "Ania Aiken",
+      "profile_url": "https://www.tiktok.com/@aniaaiken",
+      "avatar_url": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/500c887ab3debe223f81882188d4ec18~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_13dd8630&x-expires=1798891200&x-signature=MQByoVKzgVKI3k%2B7%2FitbpWupfIs%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 112156,
+      "provider_verified": false,
+      "found_by": [
+        "paznokcie polska",
+        "polacy",
+        "sklep",
+        "zycie"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 147630,
+      "max_likes_seen": 8233,
+      "latest_post_at": "2026-12-23T18:17:25.000Z",
+      "polish_signal_count": 3,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "title_marker_pl"
+      ],
+      "pl_confidence": 97.5,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-01T11:58:05.512106+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 5,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 5,
+      "followers_max_seen": 112156
     },
     {
       "tiktok_id": "7373241497716442144",
@@ -30814,6 +31349,44 @@
       "followers_max_seen": 18419
     },
     {
+      "tiktok_id": "7607034102668248086",
+      "username": "makeupbyangelika",
+      "display_name": "makeupbyangelika .16💄💋🦖",
+      "profile_url": "https://www.tiktok.com/@makeupbyangelika",
+      "avatar_url": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/5f0d140a3cc183033d2b4ccdad0b9438~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=v3_4d2723e8&x-expires=1798891200&x-signature=HhvaA0IdC1IV2soRlAbXSshlsiI%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my2&sc=avatar&s=SEARCH",
+      "followers": 18252,
+      "provider_verified": true,
+      "found_by": [
+        "sephorapolska"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 54809,
+      "max_likes_seen": 2267,
+      "latest_post_at": "2026-12-30T18:28:59.000Z",
+      "polish_signal_count": 3,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "title_marker_pl"
+      ],
+      "pl_confidence": 97.5,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 18252
+    },
+    {
       "tiktok_id": "7414836444298511393",
       "username": "magic_face00",
       "display_name": "dido 🧸",
@@ -31930,6 +32503,48 @@
       "followers_max_seen": 13086
     },
     {
+      "tiktok_id": "6992685435073053702",
+      "username": "klaudasiak",
+      "display_name": "Klaudasiak",
+      "profile_url": "https://www.tiktok.com/@klaudasiak",
+      "avatar_url": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/2ba2d1536e8095132c41225652b926c1~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=v3_ae7a6145&x-expires=1798891200&x-signature=VCOWxBnY%2FsKU%2BfqTl1sfmsTPQxc%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my2&sc=avatar&s=SEARCH",
+      "followers": 12996,
+      "provider_verified": true,
+      "found_by": [
+        "jesieniara",
+        "kosmetyki polska",
+        "sephorapolska",
+        "spedzzemnadzien",
+        "sprzatanie"
+      ],
+      "posts_seen": 2,
+      "max_views_seen": 96216,
+      "max_likes_seen": 5590,
+      "latest_post_at": "2026-11-28T18:11:37.000Z",
+      "polish_signal_count": 3,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "title_marker_pl"
+      ],
+      "pl_confidence": 97.5,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-01T11:58:05.512106+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 6,
+      "posts_seen_latest_run": 2,
+      "posts_seen_total": 8,
+      "followers_max_seen": 12996
+    },
+    {
       "tiktok_id": "7105028701679879174",
       "username": "harem.mielno",
       "display_name": "Harem Mielno",
@@ -31966,48 +32581,6 @@
       "posts_seen_latest_run": 2,
       "posts_seen_total": 2,
       "followers_max_seen": 12929
-    },
-    {
-      "tiktok_id": "6992685435073053702",
-      "username": "klaudasiak",
-      "display_name": "Klaudasiak",
-      "profile_url": "https://www.tiktok.com/@klaudasiak",
-      "avatar_url": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/2ba2d1536e8095132c41225652b926c1~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=a5ce0803&x-expires=1796248800&x-signature=sqA0ZsQcczHIH9rqqqdhCs%2FKLOA%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my&sc=avatar&s=SEARCH",
-      "followers": 12644,
-      "provider_verified": true,
-      "found_by": [
-        "jesieniara",
-        "kosmetyki polska",
-        "sephorapolska",
-        "spedzzemnadzien",
-        "sprzatanie"
-      ],
-      "posts_seen": 2,
-      "max_views_seen": 93179,
-      "max_likes_seen": 5424,
-      "latest_post_at": "2026-11-28T18:11:37.000Z",
-      "polish_signal_count": 3,
-      "polish_signals": [
-        "polish_text",
-        "subtitle_pl",
-        "title_marker_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [
-        "title_marker_pl"
-      ],
-      "pl_confidence": 97.5,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-01T11:58:05.512106+00:00",
-      "last_discovered_at": "2026-12-01T22:40:29.919360+00:00",
-      "discovery_runs_seen": 5,
-      "posts_seen_latest_run": 2,
-      "posts_seen_total": 6,
-      "followers_max_seen": 12644
     },
     {
       "tiktok_id": "7285714783516410913",
@@ -34438,6 +35011,46 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 41747
+    },
+    {
+      "tiktok_id": "7658436046292698126",
+      "username": "kamila.w.usa",
+      "display_name": "Kamila w USA 🇺🇸",
+      "profile_url": "https://www.tiktok.com/@kamila.w.usa",
+      "avatar_url": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/c6a5a6ccce5a1c0014919f01000097d9~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_160b717e&x-expires=1798891200&x-signature=mU%2FkmEbtahij52%2BjAN2t8X8Ua9w%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 36675,
+      "provider_verified": false,
+      "found_by": [
+        "sklep"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 6808,
+      "max_likes_seen": 346,
+      "latest_post_at": "2026-12-28T16:21:02.000Z",
+      "polish_signal_count": 4,
+      "polish_signals": [
+        "hashtag_pl",
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "hashtag_pl",
+        "title_marker_pl"
+      ],
+      "pl_confidence": 95.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 36675
     },
     {
       "tiktok_id": "6628910325373501445",
@@ -37270,6 +37883,45 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 4,
       "followers_max_seen": 781969
+    },
+    {
+      "tiktok_id": "6756247963443610629",
+      "username": "iifym_chef",
+      "display_name": "I📸G: iifym_chef",
+      "profile_url": "https://www.tiktok.com/@iifym_chef",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7329459772267331590~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_325a96d0&x-expires=1798891200&x-signature=N%2BH71X%2Bu0o%2BrOGg34uI%2FN3P9zUA%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 780122,
+      "provider_verified": false,
+      "found_by": [
+        "słodycze",
+        "wspolpraca"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 88383,
+      "max_likes_seen": 6131,
+      "latest_post_at": "2026-12-28T14:52:39.000Z",
+      "polish_signal_count": 3,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl",
+        "title_marker_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [
+        "title_marker_pl"
+      ],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-11T10:50:06.830450+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 2,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 2,
+      "followers_max_seen": 782007
     },
     {
       "tiktok_id": "6769221711412020230",
@@ -41077,6 +41729,44 @@
       "followers_max_seen": 309101
     },
     {
+      "tiktok_id": "7015985379359540229",
+      "username": "kaperszef",
+      "display_name": "kaperszef",
+      "profile_url": "https://www.tiktok.com/@kaperszef",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/dbf23ef3e717bcdba794560a34accc11~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_4498c0d0&x-expires=1798891200&x-signature=FvOw8mMHC8kIN0cUCVuZ18pQ8Wc%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 308688,
+      "provider_verified": false,
+      "found_by": [
+        "babcia",
+        "motoryzacja",
+        "sklep",
+        "zwierzęta"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 870479,
+      "max_likes_seen": 49078,
+      "latest_post_at": "2026-10-19T11:58:37.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-08T11:22:48.849537+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 5,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 7,
+      "followers_max_seen": 308688
+    },
+    {
       "tiktok_id": "7005954759275070469",
       "username": "milossski",
       "display_name": "Milo",
@@ -41219,6 +41909,42 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 302755
+    },
+    {
+      "tiktok_id": "7118693152155796486",
+      "username": "migatomama",
+      "display_name": "MigatoMama🐈‍⬛ • IG:migatomama",
+      "profile_url": "https://www.tiktok.com/@migatomama",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/a74653de17d190fb28566ac5cfe1f97d~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=9608&refresh_token=v3_c98a874d&x-expires=1798891200&x-signature=4%2FG%2Fep%2BV2Y%2BxERwu89H8QEtDCI8%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=no1a&sc=avatar&s=SEARCH",
+      "followers": 301769,
+      "provider_verified": true,
+      "found_by": [
+        "córka",
+        "dziecko"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 300537,
+      "max_likes_seen": 12547,
+      "latest_post_at": "2026-12-28T17:07:05.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-06T11:17:30.032862+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 2,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 2,
+      "followers_max_seen": 301769
     },
     {
       "tiktok_id": "6837531952033432581",
@@ -41475,41 +42201,6 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 293255
-    },
-    {
-      "tiktok_id": "7118693152155796486",
-      "username": "migatomama",
-      "display_name": "MigatoMama🐈‍⬛ • IG:migatomama",
-      "profile_url": "https://www.tiktok.com/@migatomama",
-      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/a74653de17d190fb28566ac5cfe1f97d~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=9214b172&x-expires=1791370800&x-signature=A0EVdoaUwSFNbrSneOFqV%2BTJR2U%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
-      "followers": 292433,
-      "provider_verified": false,
-      "found_by": [
-        "dziecko"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 103418,
-      "max_likes_seen": 5237,
-      "latest_post_at": "2026-10-05T15:57:44.000Z",
-      "polish_signal_count": 2,
-      "polish_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 90.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-06T11:17:30.032862+00:00",
-      "last_discovered_at": "2026-10-06T11:17:30.032862+00:00",
-      "discovery_runs_seen": 1,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 1,
-      "followers_max_seen": 292433
     },
     {
       "tiktok_id": "7033865699672130565",
@@ -43672,6 +44363,49 @@
       "followers_max_seen": 218634
     },
     {
+      "tiktok_id": "7609800734863229974",
+      "username": "iwona_pakula",
+      "display_name": "wszystko_gra",
+      "profile_url": "https://www.tiktok.com/@iwona_pakula",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/30e22e8823c52ded03701c616ea76b2a~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_2b17af7e&x-expires=1798891200&x-signature=U3mNIBpJ9RTN6S6LTV1AhIG5LgY%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 216294,
+      "provider_verified": false,
+      "found_by": [
+        "czekolada",
+        "czosnek",
+        "dynia",
+        "kurczak",
+        "polska jedzenie",
+        "salatka",
+        "sałatka",
+        "współpracareklamowa",
+        "śliwki"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 720469,
+      "max_likes_seen": 27092,
+      "latest_post_at": "2026-12-29T10:51:30.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-02T09:41:36.657099+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 9,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 12,
+      "followers_max_seen": 216294
+    },
+    {
       "tiktok_id": "6785638935425188870",
       "username": "justynaczajkaplusmodel",
       "display_name": "JustynaCzajkaPlusSizeModel",
@@ -45007,48 +45741,6 @@
       "followers_max_seen": 179284
     },
     {
-      "tiktok_id": "7609800734863229974",
-      "username": "wszystko_gra8",
-      "display_name": "wszystko_gra",
-      "profile_url": "https://www.tiktok.com/@wszystko_gra8",
-      "avatar_url": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/30e22e8823c52ded03701c616ea76b2a~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=73c6d67a&x-expires=1793095200&x-signature=IHZlWm6JqnUPNpMlgCyjo6y%2F%2FWs%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my2&sc=avatar&s=SEARCH",
-      "followers": 178830,
-      "provider_verified": true,
-      "found_by": [
-        "czosnek",
-        "dynia",
-        "kurczak",
-        "polska jedzenie",
-        "salatka",
-        "sałatka",
-        "współpracareklamowa",
-        "śliwki"
-      ],
-      "posts_seen": 2,
-      "max_views_seen": 720469,
-      "max_likes_seen": 27092,
-      "latest_post_at": "2026-09-17T07:14:37.000Z",
-      "polish_signal_count": 2,
-      "polish_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 90.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-02T09:41:36.657099+00:00",
-      "last_discovered_at": "2026-10-26T10:08:47.745148+00:00",
-      "discovery_runs_seen": 8,
-      "posts_seen_latest_run": 2,
-      "posts_seen_total": 11,
-      "followers_max_seen": 178830
-    },
-    {
       "tiktok_id": "7140038819629990917",
       "username": "finanse_niki",
       "display_name": "Finanse Niki",
@@ -45119,6 +45811,41 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 178296
+    },
+    {
+      "tiktok_id": "6812724172323423238",
+      "username": "bartlomiej.zajda",
+      "display_name": "Bartłomiej",
+      "profile_url": "https://www.tiktok.com/@bartlomiej.zajda",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5becbd71acd70af680d3ecfe97297ce7~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_fda0b6a2&x-expires=1798891200&x-signature=%2Bdi1HjJF4zSUL8lGiDKmdi%2BZM8E%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&s=SEARCH&sc=avatar",
+      "followers": 177788,
+      "provider_verified": false,
+      "found_by": [
+        "sklep"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 412771,
+      "max_likes_seen": 16466,
+      "latest_post_at": "2026-12-28T14:57:55.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "poi_pl",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "poi_pl",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 177788
     },
     {
       "tiktok_id": "7249630628408525851",
@@ -48117,6 +48844,41 @@
       "followers_max_seen": 123819
     },
     {
+      "tiktok_id": "6983266028486853637",
+      "username": "marzena.king",
+      "display_name": "Marzena.kingdom",
+      "profile_url": "https://www.tiktok.com/@marzena.king",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/9d2417f51a087f406e2ef7e2a9cdf99a~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_b31e3ade&x-expires=1798891200&x-signature=EtZJxuDhIS%2BXRkHAtR6aTwspH%2BQ%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 123673,
+      "provider_verified": false,
+      "found_by": [
+        "sklep"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 331791,
+      "max_likes_seen": 12008,
+      "latest_post_at": "2026-10-29T16:43:19.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 123673
+    },
+    {
       "tiktok_id": "6598726553667616773",
       "username": "nataliaadamczewska",
       "display_name": "Natalia_Adamczewska_official",
@@ -48512,6 +49274,42 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 6,
       "followers_max_seen": 117237
+    },
+    {
+      "tiktok_id": "6810868662238430213",
+      "username": "tataibianka",
+      "display_name": "Tata i Bianka",
+      "profile_url": "https://www.tiktok.com/@tataibianka",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/e03bd581eaba40b65a672257a7053183~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=9608&refresh_token=v3_555d4f15&x-expires=1798891200&x-signature=p8cKBfMZTc6qss6z4cfZ%2FxKWGLM%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=no1a&sc=avatar&s=SEARCH",
+      "followers": 117052,
+      "provider_verified": true,
+      "found_by": [
+        "córka",
+        "dziecko"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 733048,
+      "max_likes_seen": 41703,
+      "latest_post_at": "2026-12-13T15:53:01.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-21T09:22:45.829607+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 2,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 2,
+      "followers_max_seen": 117052
     },
     {
       "tiktok_id": "6639253618372575237",
@@ -49911,44 +50709,6 @@
       "followers_max_seen": 104815
     },
     {
-      "tiktok_id": "6892227655446643718",
-      "username": "aniaaiken",
-      "display_name": "Ania Aiken",
-      "profile_url": "https://www.tiktok.com/@aniaaiken",
-      "avatar_url": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/500c887ab3debe223f81882188d4ec18~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=76b12e6c&x-expires=1793354400&x-signature=TgChpr7bVMexVQyB86rw9RO2rQ4%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my&s=SEARCH&sc=avatar",
-      "followers": 104787,
-      "provider_verified": true,
-      "found_by": [
-        "paznokcie polska",
-        "polacy",
-        "sklep",
-        "zycie"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 147630,
-      "max_likes_seen": 8233,
-      "latest_post_at": "2026-10-28T17:14:02.000Z",
-      "polish_signal_count": 2,
-      "polish_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 90.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-01T11:58:05.512106+00:00",
-      "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
-      "discovery_runs_seen": 4,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 4,
-      "followers_max_seen": 104787
-    },
-    {
       "tiktok_id": "247554927256883200",
       "username": "oliwciaciura",
       "display_name": "Oliwia Ciura",
@@ -50347,41 +51107,6 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 102165
-    },
-    {
-      "tiktok_id": "6810868662238430213",
-      "username": "tataibianka",
-      "display_name": "Tata i Bianka",
-      "profile_url": "https://www.tiktok.com/@tataibianka",
-      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/e03bd581eaba40b65a672257a7053183~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=9b53e66c&x-expires=1792659600&x-signature=nGegA3VrwGN2gfwrR1VCb3SgDnY%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
-      "followers": 101639,
-      "provider_verified": false,
-      "found_by": [
-        "dziecko"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 34224,
-      "max_likes_seen": 2510,
-      "latest_post_at": "2026-10-20T17:06:24.000Z",
-      "polish_signal_count": 2,
-      "polish_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 90.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-21T09:22:45.829607+00:00",
-      "last_discovered_at": "2026-10-21T09:22:45.829607+00:00",
-      "discovery_runs_seen": 1,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 1,
-      "followers_max_seen": 101639
     },
     {
       "tiktok_id": "7035370306940175365",
@@ -51530,6 +52255,42 @@
       "followers_max_seen": 91155
     },
     {
+      "tiktok_id": "6640142358813753350",
+      "username": "ewelinaswitala",
+      "display_name": "EwelinaSwitala",
+      "profile_url": "https://www.tiktok.com/@ewelinaswitala",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/361ccbe4f4ed947ae1e8671c1c23b937~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_7363264d&x-expires=1798891200&x-signature=1dSSG4j4r1cwQbFEGiaLyuXRtGs%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 91126,
+      "provider_verified": false,
+      "found_by": [
+        "macierzynstwo",
+        "słodycze"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 44948,
+      "max_likes_seen": 1047,
+      "latest_post_at": "2026-12-22T18:21:29.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-18T08:51:46.679046+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 2,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 2,
+      "followers_max_seen": 91126
+    },
+    {
       "tiktok_id": "7559531731432506390",
       "username": "swojskiejedzonko.com",
       "display_name": "Swojskie jedzonko",
@@ -51715,41 +52476,6 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 88872
-    },
-    {
-      "tiktok_id": "6640142358813753350",
-      "username": "ewelinaswitala",
-      "display_name": "EwelinaSwitala",
-      "profile_url": "https://www.tiktok.com/@ewelinaswitala",
-      "avatar_url": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-avt-0068-euttp/361ccbe4f4ed947ae1e8671c1c23b937~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=e8a9e80d&x-expires=1792396800&x-signature=Yx6H%2FdElCmRtEO4sKeLC%2F%2F5WYiI%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my2&sc=avatar&s=SEARCH",
-      "followers": 88396,
-      "provider_verified": true,
-      "found_by": [
-        "macierzynstwo"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 2401,
-      "max_likes_seen": 83,
-      "latest_post_at": "2026-10-18T07:53:34.000Z",
-      "polish_signal_count": 2,
-      "polish_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 90.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-18T08:51:46.679046+00:00",
-      "last_discovered_at": "2026-10-18T08:51:46.679046+00:00",
-      "discovery_runs_seen": 1,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 1,
-      "followers_max_seen": 88396
     },
     {
       "tiktok_id": "7594673246359602179",
@@ -52401,6 +53127,41 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 82958
+    },
+    {
+      "tiktok_id": "7405502387836126240",
+      "username": "coach_zdrowia",
+      "display_name": "coach_zdrowia",
+      "profile_url": "https://www.tiktok.com/@coach_zdrowia",
+      "avatar_url": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/97f300d50aa6eed085c438fa54b3a413~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_fd761cc6&x-expires=1798891200&x-signature=OTCMW9XJHRbhmNSF0EY%2FEDRJyUw%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 82531,
+      "provider_verified": false,
+      "found_by": [
+        "słodycze"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 14474,
+      "max_likes_seen": 331,
+      "latest_post_at": "2026-12-31T08:19:08.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 82531
     },
     {
       "tiktok_id": "6748164759890297861",
@@ -54714,6 +55475,41 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 68287
+    },
+    {
+      "tiktok_id": "7665897773083280406",
+      "username": "fucharecords",
+      "display_name": "Fucha Records",
+      "profile_url": "https://www.tiktok.com/@fucharecords",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/1b478b15539758536909bcfe6f3c6ad1~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_713f8208&x-expires=1798891200&x-signature=HkTfWsXxjXN7XhBkpyGf%2FcLDAUg%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 68077,
+      "provider_verified": false,
+      "found_by": [
+        "czekolada"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 678163,
+      "max_likes_seen": 19066,
+      "latest_post_at": "2026-12-20T17:00:00.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 68077
     },
     {
       "tiktok_id": "7341362059568137249",
@@ -60277,6 +61073,41 @@
       "followers_max_seen": 43480
     },
     {
+      "tiktok_id": "7552507065220236310",
+      "username": "mary_i_rowery",
+      "display_name": "Mary_i_rowery",
+      "profile_url": "https://www.tiktok.com/@mary_i_rowery",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/f176a0489c723c63981a10d194846e1c~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=9608&refresh_token=v3_1b3d4d52&x-expires=1798891200&x-signature=NpuKOw%2FZ%2BJabujo303UbU%2BB2HH0%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=no1a&s=SEARCH&sc=avatar",
+      "followers": 43299,
+      "provider_verified": true,
+      "found_by": [
+        "córka"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 248803,
+      "max_likes_seen": 8011,
+      "latest_post_at": "2026-12-30T18:14:37.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-16T09:02:27.125524+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 3,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 5,
+      "followers_max_seen": 43299
+    },
+    {
       "tiktok_id": "7355115999421531168",
       "username": "gumolam",
       "display_name": "Mateusz Gumola",
@@ -62192,41 +63023,6 @@
       "followers_max_seen": 36631
     },
     {
-      "tiktok_id": "7552507065220236310",
-      "username": "mary_i_rowery",
-      "display_name": "Mary_i_rowery",
-      "profile_url": "https://www.tiktok.com/@mary_i_rowery",
-      "avatar_url": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/f176a0489c723c63981a10d194846e1c~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=96035e60&x-expires=1793440800&x-signature=sQmE2afzg9m3wEt9Cg94ai1Ks14%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my&sc=avatar&s=SEARCH",
-      "followers": 36628,
-      "provider_verified": true,
-      "found_by": [
-        "córka"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 248803,
-      "max_likes_seen": 8011,
-      "latest_post_at": "2026-10-28T18:32:13.000Z",
-      "polish_signal_count": 2,
-      "polish_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 90.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-16T09:02:27.125524+00:00",
-      "last_discovered_at": "2026-10-30T10:52:28.625435+00:00",
-      "discovery_runs_seen": 2,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 4,
-      "followers_max_seen": 36628
-    },
-    {
       "tiktok_id": "6945137384145273862",
       "username": "kwilmanna",
       "display_name": "Ania & her stories 🏠✨",
@@ -63585,6 +64381,41 @@
       "followers_max_seen": 33069
     },
     {
+      "tiktok_id": "7241526352556622875",
+      "username": "skawawadowice",
+      "display_name": "skawawadowice",
+      "profile_url": "https://www.tiktok.com/@skawawadowice",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/e78a51f763d4480a3f31c9efbc21e5af~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_cceaab7a&x-expires=1798891200&x-signature=Alx9xtl%2F49PodSl%2B9DUrdGz2TnE%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 33047,
+      "provider_verified": false,
+      "found_by": [
+        "słodycze"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 185116,
+      "max_likes_seen": 363,
+      "latest_post_at": "2026-12-23T12:27:16.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-12T12:00:31.933117+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 2,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 2,
+      "followers_max_seen": 33047
+    },
+    {
       "tiktok_id": "6883096961609991174",
       "username": "akademiastudio7",
       "display_name": "Akademia Studio7 Kijowska 11",
@@ -64146,41 +64977,6 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 3,
       "followers_max_seen": 31629
-    },
-    {
-      "tiktok_id": "7241526352556622875",
-      "username": "skawawadowice",
-      "display_name": "skawawadowice",
-      "profile_url": "https://www.tiktok.com/@skawawadowice",
-      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/e78a51f763d4480a3f31c9efbc21e5af~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=a24ad3f3&x-expires=1791892800&x-signature=9aGPxSlfdg5rcmR2f%2FhsVjWVWoU%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
-      "followers": 31627,
-      "provider_verified": false,
-      "found_by": [
-        "słodycze"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 185116,
-      "max_likes_seen": 363,
-      "latest_post_at": "2026-10-09T06:49:22.000Z",
-      "polish_signal_count": 2,
-      "polish_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 90.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-12T12:00:31.933117+00:00",
-      "last_discovered_at": "2026-10-12T12:00:31.933117+00:00",
-      "discovery_runs_seen": 1,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 1,
-      "followers_max_seen": 31627
     },
     {
       "tiktok_id": "6959292249647055878",
@@ -67858,6 +68654,44 @@
       "followers_max_seen": 24079
     },
     {
+      "tiktok_id": "7428592195256665121",
+      "username": "grzaana",
+      "display_name": "GrzanA",
+      "profile_url": "https://www.tiktok.com/@grzaana",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/ee312a51ea22d6fec7b05ec677b9e810~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_6452ed7f&x-expires=1798891200&x-signature=SHyJlYa%2F4Bf4u4zn6Ze6SZ2s3OQ%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 23963,
+      "provider_verified": false,
+      "found_by": [
+        "nowosc",
+        "nowości",
+        "nowość",
+        "sklep"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 598929,
+      "max_likes_seen": 52667,
+      "latest_post_at": "2026-11-18T08:13:44.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-14T09:31:48.018598+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 5,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 5,
+      "followers_max_seen": 23963
+    },
+    {
       "tiktok_id": "7122717814964274181",
       "username": "gdziewpolscenaweekend",
       "display_name": "Gdzie w Polsce na weekend",
@@ -67962,43 +68796,6 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 23936
-    },
-    {
-      "tiktok_id": "7428592195256665121",
-      "username": "grzaana",
-      "display_name": "GrzanA",
-      "profile_url": "https://www.tiktok.com/@grzaana",
-      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/ee312a51ea22d6fec7b05ec677b9e810~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=aa73881d&x-expires=1793268000&x-signature=jdaphsG1hyaHcuBayQCn1KEZ19E%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&s=SEARCH&sc=avatar",
-      "followers": 23893,
-      "provider_verified": false,
-      "found_by": [
-        "nowosc",
-        "nowości",
-        "nowość"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 598929,
-      "max_likes_seen": 52667,
-      "latest_post_at": "2026-10-11T09:27:24.000Z",
-      "polish_signal_count": 2,
-      "polish_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 90.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-14T09:31:48.018598+00:00",
-      "last_discovered_at": "2026-10-28T10:35:37.957025+00:00",
-      "discovery_runs_seen": 4,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 4,
-      "followers_max_seen": 23947
     },
     {
       "tiktok_id": "6572914596464656390",
@@ -78977,6 +79774,41 @@
       "followers_max_seen": 10237
     },
     {
+      "tiktok_id": "7663848213418820640",
+      "username": "sonicsticks.pl",
+      "display_name": "sonicsticks.official",
+      "profile_url": "https://www.tiktok.com/@sonicsticks.pl",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/b2027c5cb4d323c5ad461883baa39e6a~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_bf404c4c&x-expires=1798891200&x-signature=oqbycPYgemCMTwcS8ft3QwcXT8k%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 10121,
+      "provider_verified": false,
+      "found_by": [
+        "słodycze"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 12372,
+      "max_likes_seen": 200,
+      "latest_post_at": "2026-12-28T15:37:08.000Z",
+      "polish_signal_count": 2,
+      "polish_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 2,
+      "polish_strong_signals": [
+        "polish_text",
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 90.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 10121
+    },
+    {
       "tiktok_id": "7533372784244720660",
       "username": "deli4you_",
       "display_name": "Deli4you",
@@ -82487,19 +83319,20 @@
       "username": "krawczyk.mateusz",
       "display_name": "Mateusz Krawczyk 📲",
       "profile_url": "https://www.tiktok.com/@krawczyk.mateusz",
-      "avatar_url": "https://p19-common-sign.tiktokcdn.com/tos-useast2a-avt-0068-euttp/b54a9400489f1f8e2d245ea7ca5dc00c~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=65a441d0&x-expires=1792573200&x-signature=HVBbGEJTvUbYG1J6F9dC80EPs2A%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my2&s=SEARCH&sc=avatar",
-      "followers": 462688,
-      "provider_verified": true,
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/b54a9400489f1f8e2d245ea7ca5dc00c~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_d018defb&x-expires=1798891200&x-signature=EGaXWxOPQ3rcEVHVmppKfzSpHQc%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 462637,
+      "provider_verified": false,
       "found_by": [
         "apple",
         "recenzja",
+        "sklep",
         "telefony polska",
         "uroda polska"
       ],
       "posts_seen": 1,
       "max_views_seen": 2176933,
       "max_likes_seen": 49698,
-      "latest_post_at": "2026-08-12T15:25:00.000Z",
+      "latest_post_at": "2026-12-28T17:19:24.000Z",
       "polish_signal_count": 2,
       "polish_signals": [
         "flag_pl",
@@ -82514,10 +83347,10 @@
       "pl_confidence": 80.0,
       "discovery_eligible": true,
       "first_discovered_at": "2026-10-01T11:58:05.512106+00:00",
-      "last_discovered_at": "2026-10-20T09:26:11.307386+00:00",
-      "discovery_runs_seen": 4,
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 5,
       "posts_seen_latest_run": 1,
-      "posts_seen_total": 5,
+      "posts_seen_total": 6,
       "followers_max_seen": 462857
     },
     {
@@ -83171,41 +84004,6 @@
       "followers_max_seen": 283718
     },
     {
-      "tiktok_id": "7015985379359540229",
-      "username": "kaperszef",
-      "display_name": "kaperszef",
-      "profile_url": "https://www.tiktok.com/@kaperszef",
-      "avatar_url": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/dbf23ef3e717bcdba794560a34accc11~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=2038bc2a&x-expires=1792832400&x-signature=KWNH%2BkMWBO1ihrlUq9RAIUxJ0MI%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my2&sc=avatar&s=SEARCH",
-      "followers": 262728,
-      "provider_verified": true,
-      "found_by": [
-        "babcia",
-        "motoryzacja",
-        "zwierzęta"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 870479,
-      "max_likes_seen": 49078,
-      "latest_post_at": "2026-10-17T07:07:51.000Z",
-      "polish_signal_count": 1,
-      "polish_signals": [
-        "subtitle_pl"
-      ],
-      "polish_strong_signal_count": 1,
-      "polish_strong_signals": [
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 80.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-08T11:22:48.849537+00:00",
-      "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
-      "discovery_runs_seen": 4,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 6,
-      "followers_max_seen": 262728
-    },
-    {
       "tiktok_id": "7331494821565154336",
       "username": "izzabella55555",
       "display_name": "💃🏼🔥𝓕𝓾𝓷𝓷𝔂𝓑𝓮𝓵𝓵𝓪🔥🕺",
@@ -83704,42 +84502,6 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 2,
       "followers_max_seen": 205328
-    },
-    {
-      "tiktok_id": "6975774240654525445",
-      "username": "maciejgymlajfer",
-      "display_name": "Gymlajfer",
-      "profile_url": "https://www.tiktok.com/@maciejgymlajfer",
-      "avatar_url": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/ee0f7442d3e8aafef14fe3adf129feec~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=10796&refresh_token=10338285&x-expires=1791802800&x-signature=U2JK9HwHJIhQnBhQLBfqfW9BQbE%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=my&s=SEARCH&sc=avatar",
-      "followers": 203989,
-      "provider_verified": true,
-      "found_by": [
-        "trening",
-        "wkdzik"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 139116,
-      "max_likes_seen": 9837,
-      "latest_post_at": "2026-10-06T08:04:56.000Z",
-      "polish_signal_count": 2,
-      "polish_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_strong_signal_count": 2,
-      "polish_strong_signals": [
-        "polish_text",
-        "subtitle_pl"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 80.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-03T09:52:50.307511+00:00",
-      "last_discovered_at": "2026-10-11T10:50:06.830450+00:00",
-      "discovery_runs_seen": 2,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 2,
-      "followers_max_seen": 203989
     },
     {
       "tiktok_id": "7404089250910782497",
@@ -92260,6 +93022,39 @@
       "followers_max_seen": 14048
     },
     {
+      "tiktok_id": "6789327133912794117",
+      "username": "adrianynn",
+      "display_name": "adrianynn",
+      "profile_url": "https://www.tiktok.com/@adrianynn",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7332791265404125189~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_ec497c32&x-expires=1798891200&x-signature=n5Lg4AZnTIrQNG%2BkBjqPWCJ5u2M%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 13940,
+      "provider_verified": false,
+      "found_by": [
+        "czekolada"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 22264,
+      "max_likes_seen": 379,
+      "latest_post_at": "2026-12-31T10:00:10.000Z",
+      "polish_signal_count": 1,
+      "polish_signals": [
+        "subtitle_pl"
+      ],
+      "polish_strong_signal_count": 1,
+      "polish_strong_signals": [
+        "subtitle_pl"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 80.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 13940
+    },
+    {
       "tiktok_id": "7200657441414218758",
       "username": "aldona.hartwinska",
       "display_name": "aldona.hartwinska",
@@ -94557,42 +95352,6 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 2,
       "followers_max_seen": 10582
-    },
-    {
-      "tiktok_id": "6756247963443610629",
-      "username": "iifym_chef",
-      "display_name": "I📸G: iifym_chef",
-      "profile_url": "https://www.tiktok.com/@iifym_chef",
-      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7329459772267331590~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=3982a158&x-expires=1791799200&x-signature=tNk04vUnck2AvkJH7ujxyOUSPW0%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
-      "followers": 782007,
-      "provider_verified": false,
-      "found_by": [
-        "wspolpraca"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 88383,
-      "max_likes_seen": 6131,
-      "latest_post_at": "2026-10-10T15:00:47.000Z",
-      "polish_signal_count": 2,
-      "polish_signals": [
-        "polish_text",
-        "title_marker_pl"
-      ],
-      "polish_strong_signal_count": 1,
-      "polish_strong_signals": [
-        "polish_text"
-      ],
-      "polish_weak_signals": [
-        "title_marker_pl"
-      ],
-      "pl_confidence": 72.5,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-11T10:50:06.830450+00:00",
-      "last_discovered_at": "2026-10-11T10:50:06.830450+00:00",
-      "discovery_runs_seen": 1,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 1,
-      "followers_max_seen": 782007
     },
     {
       "tiktok_id": "6758332432959915013",
@@ -97717,51 +98476,18 @@
       "followers_max_seen": 1502580
     },
     {
-      "tiktok_id": "6717206765132268550",
-      "username": "technostrefa",
-      "display_name": "TechnoStrefa",
-      "profile_url": "https://www.tiktok.com/@technostrefa",
-      "avatar_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/39a96f9eb241d5ea0580b40c0834f8f0~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=9608&refresh_token=b6ed1459&x-expires=1793005200&x-signature=hgWWXLEGYhSAxYC3GD0%2F1WINonQ%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=no1a&sc=avatar&s=SEARCH",
-      "followers": 1479340,
-      "provider_verified": true,
-      "found_by": [
-        "smartfony polska",
-        "współpraca"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 3374066,
-      "max_likes_seen": 14724,
-      "latest_post_at": "2026-10-22T09:11:41.000Z",
-      "polish_signal_count": 1,
-      "polish_signals": [
-        "polish_text"
-      ],
-      "polish_strong_signal_count": 1,
-      "polish_strong_signals": [
-        "polish_text"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 65.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-03T09:52:50.307511+00:00",
-      "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
-      "discovery_runs_seen": 2,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 2,
-      "followers_max_seen": 1479340
-    },
-    {
       "tiktok_id": "7027389497621562374",
       "username": "ewa.masterchef",
       "display_name": "Ewa Szczesna",
       "profile_url": "https://www.tiktok.com/@ewa.masterchef",
-      "avatar_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/cec6be64f7393169bf85a5ba9e1be3f0~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=9608&refresh_token=1c5c7ba1&x-expires=1793354400&x-signature=%2F7ypFiDapVtfuYLmkXTxw1x7UHQ%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=no1a&sc=avatar&s=SEARCH",
-      "followers": 1475377,
-      "provider_verified": true,
+      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cec6be64f7393169bf85a5ba9e1be3f0~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=v3_f9c23b6d&x-expires=1798891200&x-signature=aUZAnWf%2BMFKD4yoeWl8XjKtJ44s%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
+      "followers": 1499717,
+      "provider_verified": false,
       "found_by": [
         "cebula",
         "cinnamonroll",
         "cynamonki",
+        "czekolada",
         "deser",
         "desery polska",
         "domowejedzenie",
@@ -97797,7 +98523,7 @@
       "posts_seen": 1,
       "max_views_seen": 25903173,
       "max_likes_seen": 607795,
-      "latest_post_at": "2026-09-24T17:04:33.000Z",
+      "latest_post_at": "2026-10-23T18:18:38.000Z",
       "polish_signal_count": 1,
       "polish_signals": [
         "polish_text"
@@ -97810,11 +98536,45 @@
       "pl_confidence": 65.0,
       "discovery_eligible": true,
       "first_discovered_at": "2026-10-01T10:41:14.725838+00:00",
-      "last_discovered_at": "2026-10-29T10:54:13.017688+00:00",
-      "discovery_runs_seen": 23,
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 24,
       "posts_seen_latest_run": 1,
-      "posts_seen_total": 61,
-      "followers_max_seen": 1475377
+      "posts_seen_total": 62,
+      "followers_max_seen": 1499717
+    },
+    {
+      "tiktok_id": "6717206765132268550",
+      "username": "technostrefa",
+      "display_name": "TechnoStrefa",
+      "profile_url": "https://www.tiktok.com/@technostrefa",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/39a96f9eb241d5ea0580b40c0834f8f0~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=9608&refresh_token=b6ed1459&x-expires=1793005200&x-signature=hgWWXLEGYhSAxYC3GD0%2F1WINonQ%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=no1a&sc=avatar&s=SEARCH",
+      "followers": 1479340,
+      "provider_verified": true,
+      "found_by": [
+        "smartfony polska",
+        "współpraca"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 3374066,
+      "max_likes_seen": 14724,
+      "latest_post_at": "2026-10-22T09:11:41.000Z",
+      "polish_signal_count": 1,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "polish_strong_signal_count": 1,
+      "polish_strong_signals": [
+        "polish_text"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 65.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2026-10-03T09:52:50.307511+00:00",
+      "last_discovered_at": "2026-10-25T09:09:54.310334+00:00",
+      "discovery_runs_seen": 2,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 2,
+      "followers_max_seen": 1479340
     },
     {
       "tiktok_id": "6811863501867385861",
@@ -104311,6 +105071,39 @@
       "followers_max_seen": 49344
     },
     {
+      "tiktok_id": "7276145948848981025",
+      "username": "marta._.mia",
+      "display_name": "𝐌𝐀𝐑𝐓𝐀",
+      "profile_url": "https://www.tiktok.com/@marta._.mia",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/b392d9b6bcd1538bbbb758c5e0ccd83f~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=9608&refresh_token=v3_4cd4e9d7&x-expires=1798891200&x-signature=BUwHZJeZ3nAw5TDGGzpI2mlOmFc%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=no1a&sc=avatar&s=SEARCH",
+      "followers": 49274,
+      "provider_verified": true,
+      "found_by": [
+        "córka"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 1189134,
+      "max_likes_seen": 46473,
+      "latest_post_at": "2026-12-15T20:39:04.000Z",
+      "polish_signal_count": 1,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "polish_strong_signal_count": 1,
+      "polish_strong_signals": [
+        "polish_text"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 65.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 49274
+    },
+    {
       "tiktok_id": "7265767003808678944",
       "username": "pogwizdaniofficial",
       "display_name": "PogwizdaniOfficial",
@@ -108423,6 +109216,39 @@
       "followers_max_seen": 20528
     },
     {
+      "tiktok_id": "7158516042578527237",
+      "username": "samira.radziej",
+      "display_name": "samira",
+      "profile_url": "https://www.tiktok.com/@samira.radziej",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/107b8c15cc6d1c59867fd1b14845fb84~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=9608&refresh_token=v3_109a636b&x-expires=1798891200&x-signature=0eoQB%2Bg8epq4VdtKgBEVep5OMN4%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=no1a&sc=avatar&s=SEARCH",
+      "followers": 20521,
+      "provider_verified": true,
+      "found_by": [
+        "córka"
+      ],
+      "posts_seen": 3,
+      "max_views_seen": 1419396,
+      "max_likes_seen": 48059,
+      "latest_post_at": "2026-12-26T06:13:02.000Z",
+      "polish_signal_count": 1,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "polish_strong_signal_count": 1,
+      "polish_strong_signals": [
+        "polish_text"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 65.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 3,
+      "posts_seen_total": 3,
+      "followers_max_seen": 20521
+    },
+    {
       "tiktok_id": "6920907682753315846",
       "username": "amazingeurope2022",
       "display_name": "Paweł",
@@ -110620,6 +111446,39 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 13660
+    },
+    {
+      "tiktok_id": "7501002160391717910",
+      "username": "justa.justa_",
+      "display_name": "Justyna Gaik - Justa 💁🏼‍♀️",
+      "profile_url": "https://www.tiktok.com/@justa.justa_",
+      "avatar_url": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/de75b504d51701668df72e6bf10192cb~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=9608&refresh_token=v3_25b08461&x-expires=1798891200&x-signature=HzSXf58yHmFzk4279P7P0EQl7mA%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=no1a&sc=avatar&s=SEARCH",
+      "followers": 13629,
+      "provider_verified": true,
+      "found_by": [
+        "córka"
+      ],
+      "posts_seen": 1,
+      "max_views_seen": 5670,
+      "max_likes_seen": 88,
+      "latest_post_at": "2026-12-26T18:07:56.000Z",
+      "polish_signal_count": 1,
+      "polish_signals": [
+        "polish_text"
+      ],
+      "polish_strong_signal_count": 1,
+      "polish_strong_signals": [
+        "polish_text"
+      ],
+      "polish_weak_signals": [],
+      "pl_confidence": 65.0,
+      "discovery_eligible": true,
+      "first_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "last_discovered_at": "2027-01-01T12:50:52.187733+00:00",
+      "discovery_runs_seen": 1,
+      "posts_seen_latest_run": 1,
+      "posts_seen_total": 1,
+      "followers_max_seen": 13629
     },
     {
       "tiktok_id": "6918404332804047878",
@@ -113901,39 +114760,6 @@
       "posts_seen_latest_run": 1,
       "posts_seen_total": 1,
       "followers_max_seen": 51938
-    },
-    {
-      "tiktok_id": "6732895800861541381",
-      "username": "aleksjaah",
-      "display_name": "aleksjaah",
-      "profile_url": "https://www.tiktok.com/@aleksjaah",
-      "avatar_url": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/4c755c8a7b4755bcfb61454073f1f363~tplv-tiktokx-cropcenter-q:1080:1080:q70.heic?dr=8837&refresh_token=50f0cf6c&x-expires=1792832400&x-signature=fgYEyYBNiBL09A08NJs3zNLXUp8%3D&t=223449c4&ps=87d6e48a&shp=d05b14bd&shcp=c1333099&idc=useast5&sc=avatar&s=SEARCH",
-      "followers": 38108,
-      "provider_verified": false,
-      "found_by": [
-        "podróż"
-      ],
-      "posts_seen": 1,
-      "max_views_seen": 484436,
-      "max_likes_seen": 25042,
-      "latest_post_at": "2026-10-14T15:03:24.000Z",
-      "polish_signal_count": 1,
-      "polish_signals": [
-        "polish_text"
-      ],
-      "polish_strong_signal_count": 1,
-      "polish_strong_signals": [
-        "polish_text"
-      ],
-      "polish_weak_signals": [],
-      "pl_confidence": 55.0,
-      "discovery_eligible": true,
-      "first_discovered_at": "2026-10-23T09:21:43.369739+00:00",
-      "last_discovered_at": "2026-10-23T09:21:43.369739+00:00",
-      "discovery_runs_seen": 1,
-      "posts_seen_latest_run": 1,
-      "posts_seen_total": 1,
-      "followers_max_seen": 38108
     },
     {
       "tiktok_id": "6882128442725712901",
